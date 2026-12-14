@@ -54,10 +54,33 @@
         (CAMPUS[p.campus] ? '<p class="person__campus person__campus--' + esc(p.campus) + '">' + CAMPUS[p.campus] + '</p>' : '') +
         '<h3 class="person__name">' + esc(p.name) + '</h3>' +
         '<p class="person__role">' + esc(p.role || '') + '</p>' +
+        (p.interests ? '<p class="person__interests"><span class="sr-only">Research interests: </span>' + esc(p.interests) + '</p>' : '') +
         (p.office ? '<p class="person__office">' + esc(p.office) + '</p>' : '') +
         stats +
         (links ? '<div class="person__links">' + links + '</div>' : '') +
       '</div></li>';
+  }
+
+  /* Campus filter: people.html?campus=ua or ?campus=msu (linked from the Home campus cards) */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('[data-campus]'));
+  var campus = new URLSearchParams(location.search).get('campus');
+  if (!CAMPUS[campus]) campus = 'all';
+
+  function render(data) {
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.getAttribute('data-campus') === campus)); });
+    var shown = data.people.filter(function (p) { return campus === 'all' || (p.campus || 'ua') === campus; });
+    var count = document.querySelector('[data-people-count]');
+    if (count) count.textContent = shown.length + (campus === 'all' ? ' people across both campuses' : ' people at ' + (campus === 'ua' ? 'The University of Alabama' : 'Mississippi State University'));
+    mount.innerHTML = data.groups.map(function (g) {
+      var members = shown.filter(function (p) { return p.group === g.id; });
+      if (!members.length) return '';
+      return '<section class="people-group" aria-labelledby="g-' + g.id + '">' +
+        '<div class="people-group__head reveal"><h2 id="g-' + g.id + '">' + esc(g.title) + '</h2><span>' + String(members.length).padStart(2, '0') + '</span></div>' +
+        '<ul class="people' + (g.id === 'faculty' ? ' people--faculty' : '') + '">' + members.map(card).join('') + '</ul>' +
+      '</section>';
+    }).join('');
+    mount.removeAttribute('aria-busy');
+    if (window.PATENT && window.PATENT.observe) window.PATENT.observe(mount.querySelectorAll('.reveal'));
   }
 
   Promise.all([
@@ -67,19 +90,18 @@
     .then(function (res) {
       var data = res[0];
       metrics = res[1].people || {};
-      var html = data.groups.map(function (g) {
-        var members = data.people.filter(function (p) { return p.group === g.id; });
-        if (!members.length) return '';
-        return '<section class="people-group" aria-labelledby="g-' + g.id + '">' +
-          '<div class="people-group__head reveal"><h2 id="g-' + g.id + '">' + esc(g.title) + '</h2><span>' + String(members.length).padStart(2, '0') + '</span></div>' +
-          '<ul class="people' + (g.id === 'faculty' ? ' people--faculty' : '') + '">' + members.map(card).join('') + '</ul>' +
-        '</section>';
-      }).join('');
-      mount.innerHTML = html;
-      mount.removeAttribute('aria-busy');
+      render(data);
       /* sections are rendered after load, so honor links like people.html#g-faculty now */
       if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView({ block: 'start' }); }
-      if (window.PATENT && window.PATENT.observe) window.PATENT.observe(mount.querySelectorAll('.reveal'));
+      chips.forEach(function (c) {
+        c.addEventListener('click', function () {
+          campus = c.getAttribute('data-campus');
+          var qs = new URLSearchParams(location.search);
+          if (campus === 'all') qs.delete('campus'); else qs.set('campus', campus);
+          history.replaceState(null, '', location.pathname + (qs.toString() ? '?' + qs : '') + location.hash);
+          render(data);
+        });
+      });
     })
     .catch(function () {
       mount.innerHTML = '<p class="empty">The team list could not be loaded. Please refresh the page, or email <a href="mailto:cs-patent@ua.edu">cs-patent@ua.edu</a>.</p>';

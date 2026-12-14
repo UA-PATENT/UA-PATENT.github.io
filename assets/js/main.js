@@ -72,26 +72,6 @@
     }
   }
 
-  /* ---------- Hero scroll scene fallback for browsers without scroll-driven animations ---------- */
-  var scene = document.querySelector('.hero--scene');
-  var nativeScroll = window.CSS && CSS.supports && CSS.supports('animation-timeline: view()');
-  if (scene && !nativeScroll && !reduceMotion) {
-    var desktop = window.matchMedia('(min-width: 1024px)');
-    var ticking = false;
-    var frame = function () {
-      ticking = false;
-      if (!desktop.matches) { scene.style.removeProperty('--p'); return; }
-      var r = scene.getBoundingClientRect();
-      var range = scene.offsetHeight - window.innerHeight;
-      var p = range > 0 ? Math.min(Math.max(-r.top / range, 0), 1) : 0;
-      scene.style.setProperty('--p', p.toFixed(4));
-    };
-    var request = function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
-    window.addEventListener('scroll', request, { passive: true });
-    window.addEventListener('resize', request);
-    frame();
-  }
-
   /* ---------- Reveals (CSS does the work natively; this is the fallback and starts line drawings) ---------- */
   var io = ('IntersectionObserver' in window && !reduceMotion) ? new IntersectionObserver(function (entries) {
     entries.forEach(function (en) {
@@ -105,42 +85,23 @@
   /* Pages that render content from JSON register their new elements here */
   window.PATENT = { observe: observe };
 
-  /* ---------- Count-up stats ---------- */
-  var countUp = function (el, to) {
-    if (reduceMotion || !('IntersectionObserver' in window)) { el.textContent = to.toLocaleString('en-US') + (el.dataset.suffix || ''); return; }
-    var obs = new IntersectionObserver(function (entries) {
-      if (!entries[0].isIntersecting) return;
-      obs.disconnect();
-      var t0 = performance.now(), dur = 1400;
-      var step = function (t) {
-        var k = Math.min((t - t0) / dur, 1);
-        var eased = 1 - Math.pow(1 - k, 4);
-        el.textContent = Math.round(to * eased).toLocaleString('en-US') + (el.dataset.suffix || '');
-        if (k < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    }, { threshold: .6 });
-    obs.observe(el);
+  /* ---------- Live stats from the data files, so the numbers never go stale ----------
+     Publications and citations both come from metrics.json, the same source as the Publications page. */
+  var setNum = function (sel, n) { var el = document.querySelector(sel); if (el && typeof n === 'number') el.textContent = n.toLocaleString('en-US'); };
+  var longDate = function (iso) {
+    var d = new Date(iso + 'T12:00:00');
+    return isNaN(d) ? iso : d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
   };
-  document.querySelectorAll('[data-count]').forEach(function (el) { countUp(el, parseInt(el.dataset.count, 10)); });
-
-  /* Live counts from the data files, so the numbers never go stale */
-  var pubCount = document.querySelector('[data-count-pubs]');
-  if (pubCount && window.fetch) {
-    fetch('assets/data/publications.json').then(function (r) { return r.json(); }).then(function (d) {
-      countUp(pubCount, d.publications.length);
-    }).catch(function () {});
-  }
-  var citeCount = document.querySelector('[data-count-citations]');
-  if (citeCount && window.fetch) {
+  if (window.fetch && document.querySelector('[data-count-pubs], [data-count-citations], [data-metrics-date]')) {
     fetch('assets/data/metrics.json').then(function (r) { return r.json(); }).then(function (d) {
-      countUp(citeCount, d.lab.citations);
+      setNum('[data-count-pubs]', d.lab.publications);
+      setNum('[data-count-citations]', d.lab.citations);
+      document.querySelectorAll('[data-metrics-date]').forEach(function (el) { el.textContent = longDate(d.updated); });
     }).catch(function () {});
   }
-  var memberCount = document.querySelector('[data-count-members]');
-  if (memberCount && window.fetch) {
+  if (window.fetch && document.querySelector('[data-count-members]')) {
     fetch('assets/data/people.json').then(function (r) { return r.json(); }).then(function (d) {
-      countUp(memberCount, d.people.length);
+      setNum('[data-count-members]', d.people.length);
     }).catch(function () {});
   }
 

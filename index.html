@@ -15,12 +15,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=dcff7469">
+<link rel="stylesheet" href="assets/css/style.css?v=92c2fdbe">
 <script>(function(){var d=document.documentElement,t;d.className=d.className.replace('no-js','js');try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';d.setAttribute('data-theme',t);try{if(localStorage.getItem('motion')==='paused')d.classList.add('motion-paused')}catch(e){}})();</script>
 <script src="assets/js/news.js?v=404e408c" defer></script>
-<script src="assets/js/main.js?v=bb76cafc" defer></script>
+<script src="assets/js/main.js?v=d727e4e1" defer></script>
+<script src="assets/js/search.js?v=4f6ef1a6" defer></script>
 <script src="assets/js/highlights.js?v=afa6ad34" defer></script>
-<script src="assets/js/sims.js?v=cbb3808c" defer></script>
+<script src="assets/js/sims.js?v=af385309" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,6 +31,7 @@
     <a class="brand" href="./" aria-label="PATENT Lab home"><svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="pgnav" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8243e"/><stop offset="1" stop-color="#7a1426"/></linearGradient></defs><path d="M32 2.5 56.5 10.8v20.4c0 15.3-10.2 25.5-24.5 30.6C17.7 56.7 7.5 46.5 7.5 31.2V10.8z" fill="url(#pgnav)"/><path d="M32 7.2 52 14v17.2c0 12.6-8.4 21.1-20 25.4-11.6-4.3-20-12.8-20-25.4V14z" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.2"/><path d="M21.5 46.5V17.5h11.2a10.2 10.2 0 0 1 0 20.4H21.5" fill="none" stroke="#fff" stroke-width="5.8" stroke-linejoin="round"/><g fill="#c9ced1"><rect x="26.4" y="28.6" width="2.6" height="4" rx="1"/><rect x="30.4" y="26" width="2.6" height="6.6" rx="1"/><rect x="34.4" y="23" width="2.6" height="9.6" rx="1"/></g></svg>PATENT<span class="brand__lab">LAB</span><small>UA · MSU</small></a>
     <nav aria-label="Primary"><ul class="nav__links" id="nav-links"><li><a href="research.html">Research</a></li><li><a href="people.html">People</a></li><li><a href="publications.html">Publications</a></li><li><a href="news.html">News</a></li><li><a href="funding.html">Funding</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
     <div class="nav__actions">
+      <button class="icon-toggle" type="button" data-search-open aria-haspopup="dialog" aria-expanded="false" aria-label="Search the website" title="Search (/)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <button class="icon-toggle" type="button" data-motion-toggle aria-pressed="false" aria-label="Pause animations"><svg class="icon--pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="5" width="3.6" height="14" rx="1.2"/><rect x="13.9" y="5" width="3.6" height="14" rx="1.2"/></svg><svg class="icon--play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></button>
       <button class="icon-toggle" type="button" data-theme-toggle aria-label="Switch theme"><svg class="icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7Z"/></svg></button>
       <button class="icon-toggle nav__menu" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
@@ -38,70 +40,66 @@
 </header>
 
 <main id="main">
-  <section class="hero hero--scene" aria-label="Introduction">
-    <div class="hero__sticky">
-      <div class="hero__bg" aria-hidden="true"></div>
-      <div class="hero__inner">
-        <div class="hero__word-wrap">
-          <p class="hero__full">Predictive Analytics &amp; Technology Integration Lab</p>
-          <h1><span class="sr-only">PATENT Lab: Predictive Analytics and Technology Integration Lab</span><span class="hero__word hero__word--lab" aria-hidden="true">PATENT<span class="hero__lab"> LAB</span></span></h1>
-        </div>
-        <div class="hero__content">
-          <p class="hero__tag">AI for health, security, and intelligent machines.</p>
-          <div class="btns">
-            <a class="btn btn--crimson" href="research.html">Explore our research</a>
-            <a class="btn btn--ghost" href="people.html">Meet the team</a>
-          </div>
+  <section class="hero hero--home" aria-labelledby="hero-h">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <p class="hero__full">Predictive Analytics &amp; Technology Integration Lab</p>
+      <h1 id="hero-h"><span class="sr-only">PATENT Lab: Predictive Analytics and Technology Integration Lab</span><span class="hero__word hero__word--lab" aria-hidden="true">PATENT<span class="hero__lab"> LAB</span></span></h1>
+      <div class="hero__content">
+        <p class="hero__tag">Explainable AI for cybersecurity, healthcare, and autonomous systems</p>
+        <p class="hero__lead">We build AI that helps people investigate network threats, assess health risks, and understand how machines interpret their surroundings.</p>
+        <p class="hero__joint">A joint research lab at <b>The University of Alabama</b> and <b>Mississippi State University</b>.</p>
+        <div class="btns">
+          <a class="btn btn--crimson" href="research.html">Explore our research</a>
+          <a class="btn btn--ghost" href="people.html">Meet the team</a>
         </div>
       </div>
-      <div class="hero__veil" aria-hidden="true"></div>
-      <span class="scroll-cue" aria-hidden="true"></span>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="mission">
-    <div class="wrap">
-      <h2 id="mission" class="sr-only">Our mission</h2>
-      <p class="statement"><span class="statement__fill">At PATENT, we build <em>explainable, data-driven AI</em> for healthcare, cybersecurity, robotics, and computer vision, turning complex data into predictions people can trust and act on.</span></p>
-      <dl class="stats">
-        <div class="stat reveal"><dt>Publications since 2021</dt><dd data-count-pubs>139</dd></div>
-        <div class="stat reveal" style="--d:.06s"><dt>Citations to those papers</dt><dd data-count-citations>4,243</dd></div>
-        <div class="stat reveal" style="--d:.12s"><dt>Lab members</dt><dd data-count-members>12</dd></div>
-        <div class="stat reveal" style="--d:.18s"><dt>Paper awards in 2026</dt><dd data-count="3">3</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="section section--alt" aria-labelledby="areas">
+  <section class="section section--alt section--areas" aria-labelledby="areas">
     <div class="wrap">
       <div class="section__head reveal">
-        <span class="eyebrow">What we do</span>
+        <span class="eyebrow">Research areas</span>
         <h2 id="areas" class="display">Four areas. One idea: AI you can explain.</h2>
+        <p class="lead">We build explainable, data-driven AI for healthcare, cybersecurity, robotics, and computer vision, turning complex data into predictions people can trust and act on.</p>
       </div>
       <div class="bento">
-        <article class="tile tile--wide reveal">
-          <div class="tile__art sim" data-compact data-name="the cybersecurity simulation" data-sim="security" data-label="Simulation: packets flow through an intrusion detection system; attacks are blocked with an explanation of the features behind each alert."><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="draw" style="--len:520" d="M100 18 166 42v52c0 44-28 76-66 88-38-12-66-44-66-88V42Z"/><path class="draw" style="--len:400" opacity=".45" d="M100 42 144 58v38c0 30-18 52-44 62-26-10-44-32-44-62V58Z"/><path class="draw" style="--len:110" stroke-width="3.2" d="m80 100 14 14 28-30"/><g fill="currentColor" stroke="none" opacity=".5"><circle cx="20" cy="150" r="2"/><circle cx="34" cy="166" r="2"/><circle cx="180" cy="150" r="2"/><circle cx="168" cy="168" r="2"/><circle cx="186" cy="128" r="2"/><circle cx="14" cy="126" r="2"/></g></svg></div>
+        <article class="tile tile--demo tile--wide reveal">
+          <figure class="tile__demo">
+            <div class="sim" data-still data-name="the cybersecurity demo" data-sim="security" data-label="Demo: packets flow through an intrusion detection system; attacks are blocked, with the features behind each alert listed."><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M100 18 166 42v52c0 44-28 76-66 88-38-12-66-44-66-88V42Z"/><path opacity=".45" d="M100 42 144 58v38c0 30-18 52-44 62-26-10-44-32-44-62V58Z"/><path stroke-width="3.2" d="m80 100 14 14 28-30"/></svg></div>
+            <figcaption>See which features cause a network alert to fire.</figcaption>
+          </figure>
           <span class="eyebrow">01</span>
           <h3>Cybersecurity</h3>
           <p>Explainable intrusion detection, agentic AI for incident response, threat intelligence, and securing the machine-learning pipeline itself.</p>
           <a class="link-arrow tile__link" href="research.html#security">Explore<span class="sr-only"> cybersecurity research</span></a>
         </article>
-        <article class="tile tile--narrow reveal" style="--d:.08s">
-          <div class="tile__art sim" data-compact data-name="the healthcare simulation" data-sim="healthcare" data-label="Simulation: a live ECG trace; irregular heartbeats are flagged and raise a risk score."><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="draw" style="--len:380" d="M6 112h46l12-30 16 62 18-96 16 82 10-18h70"/><circle class="pulse-dot" cx="188" cy="112" r="5" fill="currentColor" stroke="none"/><path opacity=".3" d="M6 150h188M6 74h188"/></svg></div>
+        <article class="tile tile--demo tile--narrow reveal" style="--d:.08s">
+          <figure class="tile__demo">
+            <div class="sim" data-still data-name="the healthcare demo" data-sim="healthcare" data-label="Demo: a live ECG trace; irregular heartbeats are flagged and raise a risk score."><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 112h46l12-30 16 62 18-96 16 82 10-18h70"/><path opacity=".3" d="M6 150h188M6 74h188"/></svg></div>
+            <figcaption>Watch irregular heartbeats get flagged and raise the risk score.</figcaption>
+          </figure>
           <span class="eyebrow">02</span>
           <h3>Healthcare</h3>
           <p>Patient-centric knowledge graphs, clinical language models, and interpretable risk prediction.</p>
           <a class="link-arrow tile__link" href="research.html#healthcare">Explore<span class="sr-only"> healthcare research</span></a>
         </article>
-        <article class="tile tile--half reveal">
-          <div class="tile__art sim" data-compact data-name="the robotics and cyber-physical systems simulation" data-sim="cps" data-label="Simulation: a robot plans a path with the A-star algorithm and replans when an obstacle appears."><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="draw" style="--len:420" d="M30 160 70 110l50 20 50-80"/><path class="draw" style="--len:300" opacity=".45" d="M70 110 60 50l60-10 50 10M120 130l10 40"/><g fill="currentColor" stroke="none"><circle cx="30" cy="160" r="6"/><circle cx="70" cy="110" r="6"/><circle cx="120" cy="130" r="6"/><circle class="pulse-dot" cx="170" cy="50" r="7"/><circle cx="60" cy="50" r="4" opacity=".6"/><circle cx="120" cy="40" r="4" opacity=".6"/><circle cx="130" cy="170" r="4" opacity=".6"/></g></svg></div>
+        <article class="tile tile--demo tile--half reveal">
+          <figure class="tile__demo">
+            <div class="sim" data-still data-name="the robotics demo" data-sim="cps" data-label="Demo: a robot plans a path with the A-star algorithm and replans when an obstacle appears."><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 160 70 110l50 20 50-80"/><path opacity=".45" d="M70 110 60 50l60-10 50 10M120 130l10 40"/><g fill="currentColor" stroke="none"><circle cx="30" cy="160" r="6"/><circle cx="70" cy="110" r="6"/><circle cx="120" cy="130" r="6"/><circle cx="170" cy="50" r="7"/></g></svg></div>
+            <figcaption>Watch the robot find a new route when an obstacle blocks its path.</figcaption>
+          </figure>
           <span class="eyebrow">03</span>
           <h3>Robotics &amp; Cyber-Physical Systems</h3>
           <p>Predictive maintenance, digital twins, and autonomy in unstructured, off-road environments.</p>
           <a class="link-arrow tile__link" href="research.html#cps">Explore<span class="sr-only"> robotics and cyber-physical systems research</span></a>
         </article>
-        <article class="tile tile--half reveal" style="--d:.08s">
-          <div class="tile__art sim" data-compact data-name="the computer vision simulation" data-sim="vision" data-label="Simulation: an object detector tracks moving objects with labeled bounding boxes."><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 52V28h24M156 28h24v24M180 148v24h-24M44 172H20v-24"/><rect class="draw" style="--len:360" x="62" y="66" width="86" height="70" rx="6"/><path opacity=".35" d="M20 100h160"/><circle class="pulse-dot" cx="105" cy="101" r="5" fill="currentColor" stroke="none"/><path class="draw" style="--len:200" opacity=".55" d="M62 120c20-18 40-24 86-10"/></svg></div>
+        <article class="tile tile--demo tile--half reveal" style="--d:.08s">
+          <figure class="tile__demo">
+            <div class="sim" data-still data-name="the computer vision demo" data-sim="vision" data-label="Demo: an object detector tracks moving objects with labeled bounding boxes."><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 52V28h24M156 28h24v24M180 148v24h-24M44 172H20v-24"/><rect x="62" y="66" width="86" height="70" rx="6"/><path opacity=".35" d="M20 100h160"/></svg></div>
+            <figcaption>Watch the detector label and follow each moving object.</figcaption>
+          </figure>
           <span class="eyebrow">04</span>
           <h3>Computer Vision</h3>
           <p>Seeing terrain, obstacles, and disease, from aerial imagery and LiDAR to MRI.</p>
@@ -111,124 +109,116 @@
     </div>
   </section>
 
-  <section class="section" aria-labelledby="news-h" data-news-section hidden>
+  <section class="section section--tight" aria-labelledby="joint-h">
+    <div class="wrap">
+      <article class="joint reveal">
+        <div class="joint__main">
+          <span class="eyebrow">One project, two campuses</span>
+          <h2 id="joint-h">Can AI tell how engaged a child is at a science exhibit?</h2>
+          <p>Our newest NSF project builds privacy-preserving AI that reads how K–8 learners engage with science-center exhibits, then suggests personalized next steps to keep them exploring.</p>
+          <p class="joint__meta">National Science Foundation · $749,874 · Sep 2026 – Aug 2029</p>
+          <div class="joint__links"><a class="link-arrow" href="funding.html#current-h">Our funded projects</a><a class="link-arrow" href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2618127" target="_blank" rel="noopener">NSF award details</a></div>
+        </div>
+        <div class="joint__team">
+          <h3>Investigators</h3>
+          <ul>
+            <li><span class="joint__name">Noorbakhsh Amiri Golilarz</span><span class="joint__role">Principal investigator</span><span class="joint__campus">The University of Alabama</span></li>
+            <li><span class="joint__name">Shahram Rahimi</span><span class="joint__role">Co-principal investigator</span><span class="joint__campus">The University of Alabama</span></li>
+            <li><span class="joint__name">Mehdi Ghahremani</span><span class="joint__role">Co-principal investigator</span><span class="joint__campus">Mississippi State University</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section--tight section--alt" aria-labelledby="featured-h">
+    <div class="wrap">
+      <div class="rail-head section__head reveal" style="max-width:none">
+        <div>
+          <span class="eyebrow">Featured research</span>
+          <h2 id="featured-h" class="display">Recent work.</h2>
+        </div>
+        <a class="link-arrow" href="publications.html">All publications</a>
+      </div>
+      <div class="features">
+        <article class="card feature reveal">
+          <div class="card__meta"><span class="badge">Accepted</span><span>ICMLA 2026 · 2 papers</span></div>
+          <h3>Can AI agents respond to a cyberattack while analysts stay in charge?</h3>
+          <p>Agentra turns security alerts into response plans that analysts approve, and beat static playbooks (F1 0.84 vs 0.61); AgenticCyOps shows how to keep such agent teams secure.</p>
+          <p class="feature__paper">Agentra: A Supervisable Multi-Agent Framework for Enterprise Intrusion Response · AgenticCyOps: Securing Multi-Agentic AI Integration in Enterprise Cyber Operations</p>
+          <div class="feature__links"><a class="link-arrow" href="https://arxiv.org/abs/2606.18325" target="_blank" rel="noopener">Read Agentra</a><a class="link-arrow" href="https://arxiv.org/abs/2603.09134" target="_blank" rel="noopener">Read AgenticCyOps</a></div>
+        </article>
+        <article class="card feature reveal" style="--d:.06s">
+          <div class="card__meta"><span class="badge">Journal</span><span>ACM TAISAP 2026</span></div>
+          <h3>Where can attackers break a machine-learning pipeline?</h3>
+          <p>We map the attacks on each stage of the machine-learning operations (MLOps) lifecycle to the defenses against them, and to the problems that remain open.</p>
+          <p class="feature__paper">Towards Secure MLOps: Surveying Attacks, Mitigation Strategies, and Research Challenges</p>
+          <div class="feature__links"><a class="link-arrow" href="https://doi.org/10.1145/3796728" target="_blank" rel="noopener">Read the paper</a></div>
+        </article>
+        <article class="card feature reveal" style="--d:.12s">
+          <div class="card__meta"><span class="badge">Accepted</span><span>AIDC '26 at ACSAC 2026</span></div>
+          <h3>When should AI agents be guarded by rules, and when by judges?</h3>
+          <p>28 rule-based checks backed by a panel of AI judges cut attack success on multi-agent systems from about 30% to 3%, and the rules alone stopped 78% of blocked attacks.</p>
+          <p class="feature__paper">Where Rules End and Judges Begin: Measuring the Judgment Boundary in Multi-Agent Systems Security</p>
+          <div class="feature__links"><a class="link-arrow" href="https://arxiv.org/abs/2610.07657" target="_blank" rel="noopener">Read the paper</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="cited">
+    <div class="wrap">
+      <div class="rail-head section__head reveal" style="max-width:none">
+        <div>
+          <span class="eyebrow">Most-cited papers</span>
+          <h2 id="cited" class="display">Research others build on.</h2>
+        </div>
+        <a class="link-arrow" href="publications.html#most-cited">All most-cited papers</a>
+      </div>
+      <div class="posters" data-highlights data-limit="3"></div>
+      <dl class="stats stats--home">
+        <div class="stat"><dt>Publications since 2021</dt><dd data-count-pubs>143</dd></div>
+        <div class="stat"><dt>Citations to those papers</dt><dd data-count-citations>4,435</dd></div>
+        <div class="stat"><dt>Lab members, both campuses</dt><dd data-count-members>16</dd></div>
+        <div class="stat"><dt>Paper awards in 2026</dt><dd>3</dd></div>
+      </dl>
+      <p class="stats__note">Publications and citations from Google Scholar, as of <span data-metrics-date>December 14, 2026</span>. The same figures appear on the <a href="publications.html">Publications</a> page.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight section--alt" aria-labelledby="news-h" data-news-section hidden>
     <div class="wrap news-home">
       <div class="section__head reveal">
-        <span class="eyebrow">Latest news</span>
+        <span class="eyebrow">News and awards</span>
         <h2 id="news-h" class="display">What's happening.</h2>
-        <a class="link-arrow" href="news.html">All news</a>
+        <p class="lead">Talks, grants, accepted papers, and three paper awards from IEEE CIC, CogMI, and TPS 2026.</p>
+        <div class="news-home__links"><a class="link-arrow" href="news.html">All news</a><a class="link-arrow" href="publications.html#awards-h">Award-winning papers and certificates</a></div>
       </div>
       <ul class="news-list news-list--card" data-news-latest data-limit="5" data-max-age-days="365"></ul>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="highlights" data-rail>
-    <div class="wrap">
-      <div class="rail-head section__head reveal" style="max-width:none">
-        <div>
-          <span class="eyebrow">Highlights</span>
-          <h2 id="highlights" class="display">Recent work.</h2>
-        </div>
-        <div class="rail-controls">
-          <button class="rail-btn" type="button" data-rail-prev aria-label="Previous highlights"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-          <button class="rail-btn" type="button" data-rail-next aria-label="Next highlights"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-        </div>
-      </div>
-    </div>
-    <div class="rail" tabindex="0" aria-label="Recent highlights, scrollable">
-      <a class="card" href="publications.html?q=ICMLA+2026">
-        <div class="card__meta"><span class="badge">Accepted</span><span>ICMLA 2026</span></div>
-        <h3>Two papers on agentic AI for cyber defense</h3>
-        <p>Agentra, a supervisable multi-agent framework for intrusion response, and AgenticCyOps, on securing multi-agent AI in enterprise cyber operations.</p>
-        <span class="link-arrow">See both papers</span>
-      </a>
-      <a class="card" href="https://doi.org/10.1145/3796728" target="_blank" rel="noopener">
-        <div class="card__meta"><span class="badge">Journal</span><span>ACM TAISAP 2026</span></div>
-        <h3>Towards Secure MLOps</h3>
-        <p>A survey of attacks, mitigation strategies, and open challenges across the machine-learning operations lifecycle.</p>
-        <span class="link-arrow">Read the paper</span>
-      </a>
-      <a class="card" href="https://arxiv.org/abs/2610.07657" target="_blank" rel="noopener">
-        <div class="card__meta"><span class="badge">Accepted</span><span>AIDC '26 at ACSAC 2026</span></div>
-        <h3>Where Rules End and Judges Begin</h3>
-        <p>Measuring the judgment boundary in multi-agent systems security.</p>
-        <span class="link-arrow">Read the paper</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="awards-h">
+  <section class="section section--tight" aria-labelledby="campuses">
     <div class="wrap">
       <div class="section__head reveal">
-        <span class="eyebrow">Awards · 2026</span>
-        <h2 id="awards-h" class="display">Three paper awards in one season.</h2>
-        <p class="lead">Recognized at IEEE CIC, CogMI, and TPS 2026 in San Jose.</p>
-      </div>
-      <div class="awards"><article class="award reveal" style="--d:0.00s">
-          <a class="award__img" href="assets/docs/awards/cic-2026-best-paper-falcon.pdf" target="_blank" rel="noopener" aria-label="Award certificate for FALCON: Transforming Cyber Threat Intelligence into Deployable IDS Rules with Self-Reflection (PDF, scanned image)"><img src="assets/img/awards/cic-2026-best-paper-falcon.webp" alt="Best Paper Award certificate, IEEE CIC 2026" width="1100" height="855" loading="lazy" decoding="async"></a>
-          <div class="award__body">
-            <span class="badge badge--award">★ Best Paper Award</span>
-            <h3>FALCON: Transforming Cyber Threat Intelligence into Deployable IDS Rules with Self-Reflection</h3>
-            <p class="award__venue">IEEE CIC 2026 · San Jose, CA</p>
-            <p class="award__who"><b>Shaswata Mitra</b>, <b>Subash Neupane</b>, Martin Duclos, Aritran Piplai, <b>Sudip Mittal</b>, Md Rayhanur Rahman, Edward Zieglar, <b>Shahram Rahimi</b></p>
-            <div class="award__links"><a class="link-arrow" href="https://arxiv.org/abs/2508.18684" target="_blank" rel="noopener">Read the paper</a><a class="link-arrow" href="assets/docs/awards/cic-2026-best-paper-falcon.pdf" target="_blank" rel="noopener">Certificate (PDF)</a></div>
-          </div>
-        </article><article class="award reveal" style="--d:0.06s">
-          <a class="award__img" href="assets/docs/awards/cogmi-2026-best-student-paper-snn.pdf" target="_blank" rel="noopener" aria-label="Award certificate for The Value of Spike Timing: A Leakage-Resistant Benchmark of SNN Design Choices for Network Intrusion Detection (PDF, scanned image)"><img src="assets/img/awards/cogmi-2026-best-student-paper-snn.webp" alt="Best Student Paper Award certificate, IEEE CogMI 2026" width="1100" height="855" loading="lazy" decoding="async"></a>
-          <div class="award__body">
-            <span class="badge badge--award">★ Best Student Paper Award</span>
-            <h3>The Value of Spike Timing: A Leakage-Resistant Benchmark of SNN Design Choices for Network Intrusion Detection</h3>
-            <p class="award__venue">IEEE CogMI 2026 · San Jose, CA</p>
-            <p class="award__who"><b>Raj Patel</b>, <b>Shaswata Mitra</b>, David Amebley, <b>Taye Akinrele</b>, Sayanton Dibbo, <b>Shahram Rahimi</b></p>
-            <div class="award__links"><a class="link-arrow" href="https://arxiv.org/abs/2606.01442" target="_blank" rel="noopener">Read the paper</a><a class="link-arrow" href="assets/docs/awards/cogmi-2026-best-student-paper-snn.pdf" target="_blank" rel="noopener">Certificate (PDF)</a></div>
-          </div>
-        </article><article class="award reveal" style="--d:0.12s">
-          <a class="award__img" href="assets/docs/awards/tps-2026-best-student-paper-shortcut.pdf" target="_blank" rel="noopener" aria-label="Award certificate for Shortcut Learning in Early Intrusion Detection: Header Fingerprints Across Four Datasets (PDF, scanned image)"><img src="assets/img/awards/tps-2026-best-student-paper-shortcut.webp" alt="Best Student Paper Award certificate, IEEE TPS 2026" width="1100" height="855" loading="lazy" decoding="async"></a>
-          <div class="award__body">
-            <span class="badge badge--award">★ Best Student Paper Award</span>
-            <h3>Shortcut Learning in Early Intrusion Detection: Header Fingerprints Across Four Datasets</h3>
-            <p class="award__venue">IEEE TPS 2026 · San Jose, CA</p>
-            <p class="award__who"><b>Michele Guida</b>, Stefano Iannucci, <b>Raj Patel</b>, <b>Shahram Rahimi</b>, <b>Sudip Mittal</b>, Paolo Merialdo</p><p class="award__note">Led by Michele Guida, a visiting scholar with PATENT from Roma Tre University, Italy.</p>
-            <div class="award__links"><a class="link-arrow" href="https://github.com/micheleguidaa/early-nids-artifact" target="_blank" rel="noopener">View the artifact</a><a class="link-arrow" href="assets/docs/awards/tps-2026-best-student-paper-shortcut.pdf" target="_blank" rel="noopener">Certificate (PDF)</a></div>
-          </div>
-        </article></div>
-    </div>
-  </section>
-
-  <section class="section section--alt" aria-labelledby="cited">
-    <div class="wrap">
-      <div class="rail-head section__head reveal" style="max-width:none">
-        <div>
-          <span class="eyebrow">Most-cited work</span>
-          <h2 id="cited" class="display">Research others build on.</h2>
-        </div>
-        <a class="link-arrow" href="publications.html#most-cited">All highlights</a>
-      </div>
-      <div class="posters" data-highlights data-limit="3"></div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="campuses">
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="eyebrow">One lab, two campuses</span>
+        <span class="eyebrow">Our two campuses</span>
         <h2 id="campuses" class="display">Two campuses. Growing together.</h2>
-        <p class="lead">PATENT is a joint lab of The University of Alabama and Mississippi State University, where it was founded. Our teams in Tuscaloosa and Starkville grow in tandem: we share ideas, resources, and students, and collaborate on joint projects and papers.</p>
+        <p class="lead">PATENT is a joint lab of The University of Alabama and Mississippi State University, where it was founded. Our teams in Tuscaloosa and Starkville grow in tandem: we share ideas, resources, and students, and collaborate on joint projects and papers. <a class="inline-link" href="about.html">Read our story</a>.</p>
       </div>
       <div class="campuses">
         <div class="campus campus--ua reveal">
-          <span class="eyebrow">Alabama campus</span>
+          <span class="eyebrow">Tuscaloosa, Alabama</span>
           <h3>PATENT at Alabama</h3>
-          <span class="campus__pin">Cyber Hall · Tuscaloosa, AL</span>
+          <span class="campus__pin">Cyber Hall</span>
           <p>Department of Computer Science, College of Engineering, The University of Alabama.</p>
-          <a class="link-arrow" href="people.html">Meet the team</a>
+          <div class="campus__links"><a class="link-arrow" href="people.html?campus=ua">Alabama team</a><a class="link-arrow" href="funding.html#current-h">Alabama projects</a></div>
         </div>
-        <div class="campus reveal" style="--d:.08s">
-          <span class="eyebrow">Founding campus</span>
+        <div class="campus campus--msu reveal" style="--d:.08s">
+          <span class="eyebrow">Starkville, Mississippi</span>
           <h3>PATENT at Mississippi State</h3>
-          <span class="campus__pin">Butler Hall · Starkville, MS</span>
-          <p>Department of Computer Science &amp; Engineering, Bagley College of Engineering. Home of the McKay endowment.</p>
-          <a class="link-arrow" href="about.html">Read our story</a>
+          <span class="campus__pin">Butler Hall</span>
+          <p>Department of Computer Science &amp; Engineering, Bagley College of Engineering, Mississippi State University.</p>
+          <div class="campus__links"><a class="link-arrow" href="people.html?campus=msu">Mississippi State team</a><a class="link-arrow" href="funding.html#msu-h">Mississippi State projects</a></div>
         </div>
       </div>
     </div>
@@ -236,10 +226,10 @@
 
   <section class="section section--alt" aria-labelledby="join">
     <div class="wrap cta reveal">
-      <span class="eyebrow">Join us</span>
+      <span class="eyebrow">Join or collaborate</span>
       <h2 id="join" class="display-xl">Work with us.</h2>
-      <p>We welcome curious students and partners in government and industry who want to put trustworthy AI to work.</p>
-      <div class="btns"><a class="btn btn--crimson" href="contact.html#join">Get involved</a><a class="btn btn--ghost" href="mailto:cs-patent@ua.edu">cs-patent@ua.edu</a></div>
+      <p>We welcome curious students, and partners in government and industry who want to put trustworthy AI to work.</p>
+      <div class="btns"><a class="btn btn--crimson" href="contact.html#join">Join the lab</a><a class="btn btn--ghost" href="contact.html?topic=Research+collaboration#contact-form">Discuss a collaboration</a></div>
     </div>
   </section>
 </main>

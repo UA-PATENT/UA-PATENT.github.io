@@ -74,6 +74,7 @@
     this.bursts = this.bursts.filter(function (b) { return b.a > 0; });
     if (this.explain) { this.explain.life -= dt; if (this.explain.life <= 0) this.explain = null; }
   };
+  Security.prototype.ready = function () { return !!this.explain && this.explain.life > 1.6; };
   Security.prototype.draw = function (ctx, w, h) {
     var hub = this.hub, self = this, big = w > 320 && !this.compact;
     ctx.lineWidth = 1; ctx.strokeStyle = C.faint;
@@ -142,6 +143,7 @@
     this.beats.forEach(function (b) { if (!b.counted && b.type === 'pvc' && self.t > b.t0 + b.dur * .6) { b.counted = true; self.flags++; self.risk = Math.min(.98, self.risk + .28); } });
     this.risk = Math.max(.06, this.risk - dt * .05);
   };
+  Health.prototype.ready = function () { return this.flags > 0; };
   Health.prototype.draw = function (ctx, w, h) {
     var mid = h * .58, amp = h * .3, sp = this.speed, big = w > 320 && !this.compact, x, i;
     ctx.strokeStyle = C.faint; ctx.lineWidth = 1;
@@ -237,6 +239,7 @@
     if (this.path.length <= 1) { this.state = 'wait'; this.timer = .7; }
     this.trail.forEach(function (p) { p.a -= dt * .5; }); this.trail = this.trail.filter(function (p) { return p.a > 0; });
   };
+  Robot.prototype.ready = function () { return this.replans > 0 && this.state === 'move' && this.trail.length > 2; };
   Robot.prototype.draw = function (ctx, w, h) {
     var s = this.cell, ox = this.ox, oy = this.oy, self = this, x, y;
     for (y = 0; y < this.rows; y++) for (x = 0; x < this.cols; x++) {
@@ -416,7 +419,9 @@
     canvas.setAttribute('aria-label', el.getAttribute('data-label') || 'Animated simulation');
     el.appendChild(canvas); el.classList.add('sim--live');
     var ctx = canvas.getContext('2d'), sim = new Sim(), w = 0, h = 0, visible = false, last = 0, raf = 0;
-    var paused = root.classList.contains('motion-paused');
+    /* data-still: open on a still frame and play only when the visitor asks (Home page demos) */
+    var still = el.hasAttribute('data-still'), asked = false;
+    var paused = still || root.classList.contains('motion-paused');
     sim.compact = el.hasAttribute('data-compact');
     function resize() {
       var r = el.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -432,32 +437,38 @@
       var dt = last ? Math.min((t - last) / 1000, .05) : .016; last = t;
       sim.step(dt); paint(); raf = requestAnimationFrame(frame);
     }
-    function start() { if (!raf && !reduce && !paused) { last = 0; raf = requestAnimationFrame(frame); } }
+    function start() { if (!raf && (!reduce || asked) && !paused) { last = 0; raf = requestAnimationFrame(frame); } }
     function setPaused(p) {
       paused = p;
       if (btn) {
         var what = el.getAttribute('data-name') || 'this simulation';
-        btn.innerHTML = (p ? '<svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg>Play'
-                           : '<svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>Pause');
+        var word = still ? ' demo' : '';
+        btn.innerHTML = (p ? '<svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg>Play' + word
+                           : '<svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>Pause' + word);
         btn.setAttribute('aria-pressed', String(p)); btn.setAttribute('aria-label', (p ? 'Play ' : 'Pause ') + what);
       }
       if (!p && visible) start();
     }
     var btn = null;
-    if (!reduce) {
+    if (!reduce || still) {
       btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'sim__toggle' + (el.hasAttribute('data-compact') ? ' sim__toggle--tile' : '');
-      btn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); setPaused(!paused); });
-      /* inside a home-page card, the button sits on the card itself so it stays above the card's link */
-      (el.closest('.tile') || el).appendChild(btn);
+      btn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); asked = paused; setPaused(!paused); });
+      /* in a compact card the button sits on the card itself so it stays above the card's link; Home demos keep it in their panel */
+      (still ? el : el.closest('.tile') || el).appendChild(btn);
     }
     setPaused(paused);
-    document.addEventListener('patent:motion', function (e) { setPaused(e.detail.paused); });
+    /* the site-wide pause stops every demo; site-wide play resumes only the demos a visitor started */
+    document.addEventListener('patent:motion', function (e) { if (e.detail.paused) setPaused(true); else if (!still || asked) setPaused(false); });
     resize();
     if (window.ResizeObserver) new ResizeObserver(resize).observe(el);
-    if (reduce || paused) { for (var i = 0; i < 150; i++) sim.step(1 / 30); paint(); }
-    if (reduce) { /* still frame only */ }
+    if (reduce || paused) {
+      for (var i = 0; i < 150; i++) sim.step(1 / 30);
+      for (i = 0; sim.ready && !sim.ready() && i < 1800; i++) sim.step(1 / 30);
+      paint();
+    }
+    if (reduce) { visible = true; /* a still frame until the visitor presses Play */ }
     else if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (en) { visible = en[0].isIntersecting; if (visible) start(); }, { rootMargin: '80px' }).observe(el);
     } else { visible = true; start(); }

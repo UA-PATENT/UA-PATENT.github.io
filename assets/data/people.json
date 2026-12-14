@@ -25,6 +25,7 @@
   {
    "name": "Dr. Shahram Rahimi",
    "role": "Department Head, Professor",
+   "interests": "Computational intelligence, AI, knowledge-based systems, and smart health",
    "group": "faculty",
    "office": "Cyber Hall 3022",
    "email": "srahimi1@ua.edu",
@@ -37,6 +38,7 @@
   {
    "name": "Dr. Sudip Mittal",
    "role": "Associate Professor",
+   "interests": "AI, data science, cybersecurity, cyber-physical systems, and cyber threat intelligence",
    "group": "faculty",
    "office": "Cyber Hall 3011",
    "email": "sudip.mittal@ua.edu",
@@ -49,6 +51,7 @@
   {
    "name": "Dr. Noorbakhsh Amiri Golilarz",
    "role": "Assistant Professor",
+   "interests": "Deep learning, cognitive neuroscience, computer vision, and image processing",
    "group": "faculty",
    "office": "Cyber Hall 3006",
    "email": "namirigolilarz@ua.edu",
@@ -61,6 +64,7 @@
   {
    "name": "Dr. Subash Neupane",
    "role": "Assistant Professor",
+   "interests": "AI for healthcare",
    "group": "faculty",
    "office": "Cyber Hall 2210",
    "email": "sneupane4@ua.edu",
@@ -71,6 +75,7 @@
   {
    "name": "Dr. Andy Perkins",
    "role": "Professor; Director at Mississippi State",
+   "interests": "Computational biology, graph theory, and high-performance computing",
    "group": "faculty",
    "campus": "msu",
    "office": "Butler Hall 300",
@@ -81,6 +86,7 @@
   {
    "name": "Logan Cummins",
    "role": "Research Associate",
+   "interests": "Explainable AI, machine learning, cognitive science, and human-computer interaction",
    "group": "staff",
    "campus": "msu",
    "email": "nlc123@msstate.edu",
@@ -90,6 +96,7 @@
   {
    "name": "Raj Patel",
    "role": "PhD Student",
+   "interests": "Cybersecurity, AI, cloud computing, and cyber threats",
    "group": "phd",
    "email": "rpatel38@ua.edu",
    "scholar": "https://scholar.google.com/citations?user=2qoIGecAAAAJ&hl=en",
@@ -101,6 +108,7 @@
   {
    "name": "Himanshu Tripathi",
    "role": "PhD Student",
+   "interests": "Clinical AI, healthcare compliance, LLM safety and alignment, multi-agent systems, and neuro-symbolic AI",
    "group": "phd",
    "email": "htripathi@crimson.ua.edu",
    "linkedin": "https://www.linkedin.com/in/himanshu-tripathi-154a80274",
@@ -110,6 +118,7 @@
   {
    "name": "Shaswata Mitra",
    "role": "PhD Student",
+   "interests": "Agentic AI, representation learning, AI safety, cybersecurity, and graph machine learning",
    "group": "phd",
    "email": "smitra3@crimson.ua.edu",
    "scholar": "https://scholar.google.com/citations?user=drsx2nkAAAAJ&hl=en",
@@ -120,6 +129,7 @@
   {
    "name": "Taye Akinrele",
    "role": "PhD Student",
+   "interests": "AI, hydrology, and cybersecurity",
    "group": "phd",
    "email": "toakinrele@crimson.ua.edu",
    "scholar": "https://scholar.google.com/citations?user=ZtndUIAAAAAJ&hl=en",
@@ -130,6 +140,7 @@
   {
    "name": "Maryam Akhavan Aghdam",
    "role": "PhD Student",
+   "interests": "Machine learning, generative AI, medical imaging, and healthcare",
    "group": "phd",
    "email": "makhavanaghdam@crimson.ua.edu",
    "scholar": "https://scholar.google.com/citations?user=xe0N6H8AAAAJ&hl=en",
@@ -139,6 +150,7 @@
   {
    "name": "Sagar Neupane",
    "role": "PhD Student",
+   "interests": "Healthcare AI, privacy-preserving machine learning, agentic AI, and clinical workflows",
    "group": "phd",
    "scholar": "https://scholar.google.com/citations?user=zAPCf5gAAAAJ&hl=en",
    "linkedin": "https://www.linkedin.com/in/sagarneupane/",
@@ -163,6 +175,7 @@
   {
    "name": "Tom Pawelek",
    "role": "PhD Student",
+   "interests": "Security for agentic LLMs and genetic algorithms in AI",
    "group": "phd",
    "campus": "msu",
    "email": "tp1333@msstate.edu",
@@ -172,6 +185,7 @@
   {
    "name": "Charlotte Crowell",
    "role": "Undergraduate Researcher",
+   "interests": "Agentic AI, AI in education, and machine learning",
    "group": "ug",
    "email": "cecrowell@crimson.ua.edu",
    "scholar": "https://scholar.google.com/citations?user=l-qKGlsAAAAJ&hl=en",

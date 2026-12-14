@@ -21,6 +21,7 @@ Edit [`assets/data/people.json`](assets/data/people.json). Each person is one en
 {
   "name": "Jane Doe",
   "role": "PhD Student",
+  "interests": "Explainable intrusion detection and secure MLOps",
   "group": "phd",
   "campus": "ua",
   "office": "Cyber Hall 3000",
@@ -34,7 +35,8 @@ Edit [`assets/data/people.json`](assets/data/people.json). Each person is one en
 ```
 
 - `group` must be one of the `id`s in the `groups` list: `faculty`, `staff`, `phd`, `ms`, `ug`. Empty groups are hidden.
-- `campus` is `ua` or `msu`; the card shows "Alabama" or "Mississippi State" above the name.
+- `campus` is `ua` or `msu`; the card shows "Alabama" or "Mississippi State" above the name. The People page has campus filter chips, and `people.html?campus=ua` or `?campus=msu` opens it filtered (the Home campus cards link there).
+- `interests` is one plain-language line under the role, to help prospective students decide whom to contact. The current lines come from each person's Google Scholar profile (Andy Perkins: his MSU faculty page; Tom Pawelek: his website). Jasper Stone and Nazmul Hoque have none yet.
 - `office`, `scholar`, `linkedin`, `github`, `website`, and `photo` are optional. Fields you leave out are hidden.
 - `metrics` (faculty only) is a key into `metrics.json` (`rahimi`, `mittal`, `amiri`, `neupane`). It shows that person's Google Scholar citations and h-index on the card.
 - Without `photo`, the card shows a blank portrait.
@@ -138,6 +140,14 @@ The form on `contact.html` sends messages to **cs-patent@ua.edu** through [FormS
 
 Every page repeats the same navigation and footer. If you change one, update all of them.
 
+## Site search
+
+The magnifier in the header (or the `/` key, or Ctrl/⌘ + K) opens site search. It runs entirely in the visitor's browser (GitHub Pages has no server). The first time it opens, `assets/js/search.js` reads the pages listed in its `PAGES` array and the team, publication, and news data files, so new text is searchable as soon as it's published. There is nothing to rebuild.
+
+- Each heading on a page (h1–h3) becomes a result that links to its section. Give a section's `h2` an `id` for a precise link.
+- People link to their group on the People page, filtered to their campus. Publications open the Publications list pre-searched for that paper.
+- To add a new page to search, add it to `PAGES` in `search.js`. `news-submit.html` is left out on purpose.
+
 ## Design notes
 
 - Styles live in `assets/css/style.css`. Colors are design tokens at the top, with dark and light themes.
@@ -147,8 +157,9 @@ Every page repeats the same navigation and footer. If you change one, update all
 - **UA marks:** the nav shows UA's official Capstone A (Script A ®), and the footer shows the official UA wordmark. The unmodified files come from `assetfiles.ua.edu/brand/logos/` and live in `assets/img/ua/`. UA's rules require the Capstone A to appear with the University nameplate on the same page, so keep both. Don't recolor, redraw, or alter them; for other versions, contact Strategic Communications (brand.ua.edu).
 - **Sponsor logos:** official logos for NSF, NSA, DoD, ERDC (U.S. Army Corps of Engineers), Army, DOE, DOT, and ARC are in `assets/img/sponsors/`. They were rendered unmodified from public-domain seals on Wikimedia Commons, nsf.gov, and arc.gov. The Funding page states that they identify funding sources and imply no endorsement; keep that sentence. NSF requires award recipients to use its logo. To add a sponsor, drop `name.webp` in that folder and add it to `SPONSOR_LOGOS` in the page generator.
 - **Cache-busting:** every CSS and JS link carries `?v=<content hash>`, so visitors always get the current files after a change. Regenerate the pages after editing CSS or JS so the hash updates.
-- The research simulations live in `assets/js/sims.js`. Any element with `data-sim="security|healthcare|cps|vision|training"` gets a canvas. The SVG inside it is the fallback. `data-compact` hides the text overlays.
-- Motion follows the scroll position, using CSS scroll-driven animations where the browser supports them and a small JavaScript fallback elsewhere. It animates only `opacity` and `transform`.
+- The research simulations live in `assets/js/sims.js`. Any element with `data-sim="security|healthcare|cps|vision|training"` gets a canvas. The SVG inside it is the fallback. `data-compact` hides the text overlays. `data-still` (used on Home) opens on a meaningful still frame with a **Play demo** button; the site-wide pause stops every demo, and site-wide play resumes only demos a visitor started.
+- No text is tied to scroll position: the Home hero and mission appear at full contrast immediately. Content fades in briefly as it enters the view, animating only `opacity` and `transform`.
+- Home and Publications both read publication and citation counts from `metrics.json` and show its `updated` date ("as of …") wherever an element has `data-metrics-date`.
 - If the visitor's system asks for reduced motion, all motion is turned off.
 
 ## Accessibility
