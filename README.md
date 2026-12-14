@@ -22,6 +22,7 @@ Edit [`assets/data/people.json`](assets/data/people.json). Each person is one en
   "name": "Jane Doe",
   "role": "PhD Student",
   "group": "phd",
+  "campus": "ua",
   "office": "Cyber Hall 3000",
   "email": "jdoe@crimson.ua.edu",
   "scholar": "https://scholar.google.com/citations?user=XXXX",
@@ -32,7 +33,8 @@ Edit [`assets/data/people.json`](assets/data/people.json). Each person is one en
 }
 ```
 
-- `group` must be one of the `id`s in the `groups` list: `faculty`, `phd`, `ms`, `ug`. Empty groups are hidden.
+- `group` must be one of the `id`s in the `groups` list: `faculty`, `staff`, `phd`, `ms`, `ug`. Empty groups are hidden.
+- `campus` is `ua` or `msu`; the card shows "Alabama" or "Mississippi State" above the name.
 - `office`, `scholar`, `linkedin`, `github`, `website`, and `photo` are optional. Fields you leave out are hidden.
 - `metrics` (faculty only) is a key into `metrics.json` (`rahimi`, `mittal`, `amiri`, `neupane`). It shows that person's Google Scholar citations and h-index on the card.
 - Without `photo`, the card shows a blank portrait.
@@ -92,7 +94,8 @@ Edit [`assets/data/publications.json`](assets/data/publications.json). The list 
 - Everyone in `people.json` with a `scholar` link gets citations, h-index, and i10-index in `metrics.json`. These appear on their People card. To add someone, add their Scholar link.
 - Faculty profiles supply `publications.json`: journal and conference papers since `start_year` in [`scripts/scholar_config.json`](scripts/scholar_config.json), with copies of the same paper merged.
 - Entries marked `"curated": true` are kept as written. Use this for papers with verified details, awards, or a DOI.
-- If Google Scholar blocks the runner, the script tries [SerpAPI](https://serpapi.com) when a `SERPAPI_KEY` repository secret is set. Otherwise it keeps last week's copy in `scripts/cache/`, so a blocked run never wipes data.
+- **Google Scholar blocks GitHub's servers** (HTTP 403), so on GitHub the sync only works through [SerpAPI](https://serpapi.com): set a `SERPAPI_KEY` repository secret (Settings → Secrets and variables → Actions). A run uses about 15 searches; the free plan allows 250 a month. If no profile can be fetched, the job fails with an error (GitHub emails the repository owner) and changes nothing, so the site never silently shows stale numbers. Running `python3 scripts/sync_scholar.py` on a lab computer and pushing also works, because Scholar doesn't block ordinary connections.
+- Entries marked `"curated": true` in `publications.json` keep their title, authors, venue, and link (corrected from authors' own pages); the sync still updates their citation counts.
 - To run it locally: `python3 scripts/sync_scholar.py`. Add `--offline` to rebuild from the cache without any network requests.
 
 ### Highlights, awards, and posters

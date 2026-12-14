@@ -2,7 +2,8 @@
  "_doc": "Settings for scripts/sync_scholar.py. Faculty Scholar profiles (people.json, group 'faculty') supply the publication list; everyone with a Scholar link gets metrics. Partner-lab papers (BRAINS Lab) count as PATENT publications only when a PATENT core faculty member (partner_lab_requires) is an author.",
  "start_year": 2021,
  "aliases": {
-  "On the Evaluation of Spiking Neural Network Configurations": "The Value of Spike Timing"
+  "On the Evaluation of Spiking Neural Network Configurations": "The Value of Spike Timing",
+  "Barkplug 2.0 and beyond-a chatbot for assisting students in high dfw courses": "Barkplug 2.0 and Beyond - a Chatbot for Assisting Students in High DFW Courses"
  },
  "skip_titles": [
   "Intelligent Systems with Applications"

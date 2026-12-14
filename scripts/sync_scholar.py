@@ -338,6 +338,12 @@ def main():
         profiles[sid] = got
 
     fresh = [s for s, v in status.items() if v in ("scholar", "serpapi")]
+    if not offline and targets and not fresh:
+        # Fail loudly: without this the weekly job "succeeds" on cached data and the site silently goes stale.
+        print("::error title=Scholar sync::No profile could be fetched (Google Scholar blocks GitHub's servers, "
+              "and SERPAPI_KEY is " + ("set but failed" if serp_key else "not set") + "). Nothing was updated. "
+              "Add a SERPAPI_KEY repository secret, or run this script from a lab computer and push.")
+        sys.exit(1)
     if fresh:
         cache["profiles"].update({s: profiles[s] for s in fresh})
         cache["fetched"] = date.today().isoformat()

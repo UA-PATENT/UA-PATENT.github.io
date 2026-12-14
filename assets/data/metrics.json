@@ -1,79 +1,86 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-12-14",
  "since": 2021,
  "people": {
   "cRqh6lwAAAAJ": {
    "name": "Dr. Shahram Rahimi",
-   "citations": 4950,
+   "citations": 5112,
    "hIndex": 34,
-   "i10": 99,
-   "citationsSince": 3412
+   "i10": 100,
+   "citationsSince": 3575
   },
   "HxIicawAAAAJ": {
    "name": "Dr. Sudip Mittal",
-   "citations": 6054,
-   "hIndex": 40,
-   "i10": 81,
-   "citationsSince": 5352
+   "citations": 6228,
+   "hIndex": 41,
+   "i10": 82,
+   "citationsSince": 5522
   },
   "aNPnv24AAAAJ": {
    "name": "Dr. Noorbakhsh Amiri Golilarz",
-   "citations": 3614,
+   "citations": 3663,
    "hIndex": 29,
    "i10": 43,
-   "citationsSince": 3128
+   "citationsSince": 3166
   },
   "EbML-C0AAAAJ": {
    "name": "Dr. Subash Neupane",
-   "citations": 1201,
+   "citations": 1274,
    "hIndex": 16,
    "i10": 17,
-   "citationsSince": 1201
+   "citationsSince": 1274
+  },
+  "OIacCjAAAAAJ": {
+   "name": "Logan Cummins",
+   "citations": 626,
+   "hIndex": 8,
+   "i10": 8,
+   "citationsSince": 625
   },
   "2qoIGecAAAAJ": {
    "name": "Raj Patel",
-   "citations": 77,
+   "citations": 87,
    "hIndex": 4,
    "i10": 3,
-   "citationsSince": 77
+   "citationsSince": 87
   },
   "1m6a2tAAAAAJ": {
    "name": "Himanshu Tripathi",
-   "citations": 154,
+   "citations": 166,
    "hIndex": 5,
    "i10": 3,
-   "citationsSince": 154
+   "citationsSince": 166
   },
   "drsx2nkAAAAJ": {
    "name": "Shaswata Mitra",
-   "citations": 548,
+   "citations": 575,
    "hIndex": 12,
    "i10": 15,
-   "citationsSince": 548
+   "citationsSince": 575
   },
   "ZtndUIAAAAAJ": {
    "name": "Taye Akinrele",
-   "citations": 2,
+   "citations": 3,
    "hIndex": 1,
    "i10": 0,
-   "citationsSince": 2
+   "citationsSince": 3
   },
-  "l-qKGlsAAAAJ": {
-   "name": "Charlotte Crowell",
+  "xe0N6H8AAAAJ": {
+   "name": "Maryam Akhavan Aghdam",
+   "citations": 410,
+   "hIndex": 5,
+   "i10": 5,
+   "citationsSince": 366
+  },
+  "zAPCf5gAAAAJ": {
+   "name": "Sagar Neupane",
    "citations": 6,
    "hIndex": 1,
    "i10": 0,
    "citationsSince": 6
   },
-  "xe0N6H8AAAAJ": {
-   "name": "Maryam Akhavan Aghdam",
-   "citations": 403,
-   "hIndex": 5,
-   "i10": 5,
-   "citationsSince": 359
-  },
-  "zAPCf5gAAAAJ": {
-   "name": "Sagar Neupane",
+  "l-qKGlsAAAAJ": {
+   "name": "Charlotte Crowell",
    "citations": 6,
    "hIndex": 1,
    "i10": 0,
@@ -99,10 +106,10 @@
   }
  },
  "lab": {
-  "publications": 139,
-  "citations": 4243,
-  "journal": 47,
-  "conference": 91,
+  "publications": 143,
+  "citations": 4435,
+  "journal": 48,
+  "conference": 94,
   "posters": 1
  }
 }

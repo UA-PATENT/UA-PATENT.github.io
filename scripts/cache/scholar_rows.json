@@ -1,12 +1,12 @@
 {
-"fetched": "2026-11-12",
+"fetched": "2026-12-14",
 "profiles": {
 "EbML-C0AAAAJ": {
 "name": "Subash Neupane",
 "metrics": {
 "Citations": {
-"all": 1201,
-"since": 1201
+"all": 1274,
+"since": 1274
 },
 "h-index": {
 "all": 16,
@@ -19,11 +19,19 @@
 },
 "rows": [
 {
+"title": "UAT-LITE: Inference-Time Uncertainty-Aware Attention for Pretrained Transformers",
+"authors": "E Hossain, SR Dipta, S Neupane, R Rana, R Shwartz-Ziv, I Garibay, ...",
+"venue": "EACL 2027",
+"year": 2027,
+"cites": 2,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:QIV2ME_5wuYC"
+},
+{
 "title": "Where Rules End and Judges Begin: Measuring the Judgment Boundary in Multi-Agent Systems Security",
 "authors": "S Mitra, R Patel, S Neupane, S Mittal, MR Rahman, S Rahimi",
-"venue": "arXiv preprint arXiv:2610.07657",
+"venue": "IEEE ACSAC 2026",
 "year": 2026,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:TFP_iSt0sucC"
 },
 {
@@ -45,9 +53,9 @@
 {
 "title": "Gated Activation Steering for Reducing Sycophancy & Hallucination in Medical Question Answering",
 "authors": "H Tripathi, S Neupane, S Mitra, S Mittal, NA Golilarz, S Rahimi",
-"venue": "arXiv preprint arXiv:2608.23666",
+"venue": "IEEE Big Data",
 "year": 2026,
-"cites": 0,
+"cites": 2,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:j3f4tGmQtD8C"
 },
 {
@@ -73,14 +81,6 @@
 "year": 2026,
 "cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:L8Ckcad2t8MC"
-},
-{
-"title": "UAT-LITE: Inference-Time Uncertainty-Aware Attention for Pretrained Transformers",
-"authors": "E Hossain, SR Dipta, S Neupane, R Rana, R Shwartz-Ziv, I Garibay, ...",
-"venue": "arXiv preprint arXiv:2602.02952",
-"year": 2026,
-"cites": 2,
-"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:QIV2ME_5wuYC"
 },
 {
 "title": "An Efficient and Interpretable Learning Approach for Large-Scale Histopathology Data",
@@ -117,9 +117,9 @@
 {
 "title": "MedBayes-Lite: A Clinical Uncertainty Governance Layer for Risk-Aware Medical Decision Support",
 "authors": "E Hossain, MMH Nipu, M Sheikh, T Nuzhat, R Rana, S Neupane, ...",
-"venue": "arXiv preprint arXiv:2511.16625",
+"venue": "Frontiers in Digital Health",
 "year": 2025,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:R3hNpaxXUhUC"
 },
 {
@@ -131,7 +131,7 @@
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:isC4tDSrTZIC"
 },
 {
-"title": "MedBayes-Lite: Bayesian Uncertainty Quantification for Safe Clinical Decision Support",
+"title": "MedBayes-Lite: bayesian uncertainty quantification for safe clinical decision support",
 "authors": "E Hossain, MMH Nipu, M Sheikh, R Rana, S Neupane, N Yousefi",
 "venue": "arXiv preprint arXiv:2511.16625",
 "year": 2025,
@@ -141,9 +141,9 @@
 {
 "title": "FALCON: Transforming Cyber Threat Intelligence into Deployable IDS Rules with Self-Reflection",
 "authors": "S Mitra, S Neupane, M Duclos, S Mittal, A Piplai, MR Rahman, E Zieglar, ...",
-"venue": "arXiv preprint arXiv:2508.18684",
+"venue": "IEEE CIC 2026",
 "year": 2025,
-"cites": 28,
+"cites": 30,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:e5wmG9Sq2KIC"
 },
 {
@@ -151,7 +151,7 @@
 "authors": "F Manzoor, V Gupta, L Pinky, Z Wang, Z Chen, Y Deng, S Neupane",
 "venue": "medRxiv",
 "year": 2025,
-"cites": 16,
+"cites": 18,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:Wp0gIr-vW9MC"
 },
 {
@@ -175,7 +175,7 @@
 "authors": "S Neupane, S Mitra, IA Fernandez, S Mittal, S Rahimi",
 "venue": "2025 IEEE Conference on Artificial Intelligence (CAI), 1070-1077",
 "year": 2025,
-"cites": 13,
+"cites": 15,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:zYLM7Y9cAGgC"
 },
 {
@@ -183,7 +183,7 @@
 "authors": "S Neupane, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2504.17669",
 "year": 2025,
-"cites": 44,
+"cites": 46,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:KlAtU1dfN6UC"
 },
 {
@@ -191,7 +191,7 @@
 "authors": "S Neupane, S Mitra, S Mittal, M Gaur, NA Golilarz, S Rahimi, A Amirlatifi",
 "venue": "ACM Transactions on Computing for Healthcare 6 (2), 1-19",
 "year": 2025,
-"cites": 43,
+"cites": 44,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:WF5omc3nYNoC"
 },
 {
@@ -229,9 +229,9 @@
 {
 "title": "CLINICSUM: Utilizing Language Models for Generating Clinical Summaries from Patient-Doctor Conversations",
 "authors": "S Neupane, H Tripathi, S Mitra, S Bozorgzad, S Mittal, S Rahimi, ...",
-"venue": "2024 IEEE International Conference on Big Data (BigData)",
+"venue": "2024 IEEE BIG DATA",
 "year": 2024,
-"cites": 23,
+"cites": 24,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:hqOjcs7Dif8C"
 },
 {
@@ -239,7 +239,7 @@
 "authors": "D Panigrahi, S Mitra, S Neupane, S Mittal, BA Blakely",
 "venue": "2024 IEEE International Conference on Big Data (BigData)",
 "year": 2024,
-"cites": 4,
+"cites": 5,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:UebtZRa9Y70C"
 },
 {
@@ -255,7 +255,7 @@
 "authors": "IA Fernandez, S Neupane, T Chakraborty, S Mitra, S Mittal, N Pillai, ...",
 "venue": "IEEE International Conference on Collaboration and Internet Computing 2024",
 "year": 2024,
-"cites": 17,
+"cites": 18,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:_FxGoFyzp5QC"
 },
 {
@@ -271,7 +271,7 @@
 "authors": "S Neupane, E Hossain, J Keith, H Tripathi, F Ghiasi, NA Golilarz, ...",
 "venue": "IEEE Frontiers in Education (FIE) 2024, 1-9",
 "year": 2024,
-"cites": 80,
+"cites": 86,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:ufrVoPGSRksC"
 },
 {
@@ -279,7 +279,7 @@
 "authors": "HSA Khatib, S Neupane, HK Manchukonda, NA Golilarz, S Mittal, ...",
 "venue": "Frontiers in Artificial Intelligence",
 "year": 2024,
-"cites": 66,
+"cites": 68,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:eQOLeE2rZwMC"
 },
 {
@@ -287,7 +287,7 @@
 "authors": "S Mitra, S Neupane, T Chakraborty, S Mittal, A Piplai, M Gaur, S Rahimi",
 "venue": "17th International Symposium on Foundations & Practice of Security (FPS – 2024)",
 "year": 2024,
-"cites": 85,
+"cites": 86,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:YsMSGLbcyi4C"
 },
 {
@@ -309,9 +309,9 @@
 {
 "title": "Security Considerations in AI-Robotics: A Survey of Current Methods, Challenges, and Opportunities",
 "authors": "S Neupane, S Mitra, IA Fernandez, S Saha, S Mittal, J Chen, N Pillai, ...",
-"venue": "IEEE Access 2024 Journal article",
+"venue": "IEEE Access 2024",
 "year": 2024,
-"cites": 125,
+"cites": 134,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:Y0pCki6q_DkC"
 },
 {
@@ -319,7 +319,7 @@
 "authors": "S Neupane, IA Fernandez, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2306.13033",
 "year": 2023,
-"cites": 63,
+"cites": 65,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:Tyk-4Ss8FVUC"
 },
 {
@@ -343,7 +343,7 @@
 "authors": "W Patterson, I Fernandez, S Neupane, M Parmar, S Mittal, S Rahimi",
 "venue": "ACM ACSAC '22: Annual Computer Security Applications Conference",
 "year": 2022,
-"cites": 6,
+"cites": 8,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:IjCSPb-OGe4C"
 },
 {
@@ -351,7 +351,7 @@
 "authors": "S Neupane, IA Fernandez, W Patterson, S Mittal, S Rahimi",
 "venue": "IEEE International Conference on Collaboration and Internet Computing 2022 …",
 "year": 2022,
-"cites": 19,
+"cites": 20,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:d1gkVwhDpl0C"
 },
 {
@@ -359,7 +359,7 @@
 "authors": "S Neupane, J Ables, W Anderson, S Mittal, S Rahimi",
 "venue": "IEEE Access 2022",
 "year": 2022,
-"cites": 431,
+"cites": 464,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:u-x6o8ySG0sC"
 },
 {
@@ -375,7 +375,7 @@
 "authors": "AI Baba, S Neupane, F Wu, FF Yaroh",
 "venue": "International Journal of Blockchains and Cryptocurrencies 2 (1), 44-67",
 "year": 2021,
-"cites": 31,
+"cites": 32,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EbML-C0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=EbML-C0AAAAJ:u5HHmVD_uO8C"
 },
 {
@@ -424,16 +424,16 @@
 "name": "Sudip Mittal",
 "metrics": {
 "Citations": {
-"all": 6054,
-"since": 5352
+"all": 6228,
+"since": 5522
 },
 "h-index": {
-"all": 40,
+"all": 41,
 "since": 38
 },
 "i10-index": {
-"all": 81,
-"since": 78
+"all": 82,
+"since": 79
 }
 },
 "rows": [
@@ -450,7 +450,7 @@
 "authors": "S Mitra, R Patel, S Neupane, S Mittal, MR Rahman, S Rahimi",
 "venue": "arXiv preprint arXiv:2610.07657",
 "year": 2026,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:4MWp96NkSFoC"
 },
 {
@@ -526,11 +526,11 @@
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:zLWjf1WUPmwC"
 },
 {
-"title": "Gated Activation Steering for Reducing Sycophancy & Hallucination in Medical Question Answering",
+"title": "Gated activation steering for reducing sycophancy & hallucination in medical question answering",
 "authors": "H Tripathi, S Neupane, S Mitra, S Mittal, NA Golilarz, S Rahimi",
 "venue": "arXiv preprint arXiv:2608.23666",
 "year": 2026,
-"cites": 0,
+"cites": 2,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:EkHepimYqZsC"
 },
 {
@@ -570,7 +570,7 @@
 "authors": "T Akinrele, J Halgren, NA Golilarz, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2606.02791",
 "year": 2026,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:t7zJ5fGR-2UC"
 },
 {
@@ -586,7 +586,7 @@
 "authors": "M Tamanna, S Mitra, M Erfan, A Ryan, S Mittal, L Williams, MR Rahman",
 "venue": "arXiv preprint arXiv:2604.02377",
 "year": 2026,
-"cites": 6,
+"cites": 7,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:j8SEvjWlNXcC"
 },
 {
@@ -594,7 +594,7 @@
 "authors": "S Mitra, R Patel, S Mittal, MR Rahman, S Rahimi",
 "venue": "arXiv preprint arXiv:2603.09134",
 "year": 2026,
-"cites": 14,
+"cites": 16,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:-_dYPAW6P2MC"
 },
 {
@@ -610,7 +610,7 @@
 "authors": "R Patel, H Tripathi, J Stone, NA Golilarz, S Mittal, S Rahimi, V Chaudhary",
 "venue": "ACM Transactions on AI Security and Privacy (TAISAP)",
 "year": 2026,
-"cites": 21,
+"cites": 24,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:_Ybze24A_UAC"
 },
 {
@@ -626,7 +626,7 @@
 "authors": "D Panigrahi, R Patel, S Mitra, S Mittal, S Rahimi",
 "venue": "IEEE Big Data 2025",
 "year": 2025,
-"cites": 2,
+"cites": 3,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:2KloaMYe4IUC"
 },
 {
@@ -658,7 +658,7 @@
 "authors": "S Mitra, S Neupane, M Duclos, S Mittal, A Piplai, MR Rahman, E Zieglar, ...",
 "venue": "arXiv preprint arXiv:2508.18684",
 "year": 2025,
-"cites": 3,
+"cites": 4,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:uc_IGeMz5qoC"
 },
 {
@@ -666,7 +666,7 @@
 "authors": "S Mitra, A Bazarov, M Duclos, S Mittal, A Piplai, M Rayhanur Rahman, ...",
 "venue": "arXiv e-prints, arXiv: 2508.18684",
 "year": 2025,
-"cites": 25,
+"cites": 26,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:_Re3VWB3Y0AC"
 },
 {
@@ -690,7 +690,7 @@
 "authors": "S Neupane, IA Fernandez, W Patterson, S Mittal, M Parmar, S Rahimi",
 "venue": "IEEE Conference on Artificial Intelligence (CAI), 2025",
 "year": 2025,
-"cites": 13,
+"cites": 15,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:OU6Ihb5iCvQC"
 },
 {
@@ -706,7 +706,7 @@
 "authors": "S Neupane, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2504.17669",
 "year": 2025,
-"cites": 44,
+"cites": 46,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:ZuybSZzF8UAC"
 },
 {
@@ -714,7 +714,7 @@
 "authors": "HS Al Khatib, S Mittal, S Rahimi, N Marhamati, S Bozorgzad",
 "venue": "IEEE Conference on Artificial Intelligence (IEEE CAI) 2025",
 "year": 2025,
-"cites": 8,
+"cites": 10,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:VL0QpB8kHFEC"
 },
 {
@@ -722,7 +722,7 @@
 "authors": "J Stone, R Patel, F Ghiasi, S Mittal, S Rahimi",
 "venue": "IEEE Conference on Artificial Intelligence (IEEE CAI) 2025",
 "year": 2025,
-"cites": 25,
+"cites": 28,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:N5tVd3kTz84C"
 },
 {
@@ -746,7 +746,7 @@
 "authors": "A Russell-Gilbert",
 "venue": "Mississippi State University",
 "year": 2025,
-"cites": 31,
+"cites": 32,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:35r97b3x0nAC"
 },
 {
@@ -762,7 +762,7 @@
 "authors": "S Mitra, S Neupane, T Chakraborty, S Mittal, A Piplai, M Gaur, S Rahimi",
 "venue": "Springer Nature Switzerland",
 "year": 2025,
-"cites": 85,
+"cites": 86,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:NJ774b8OgUMC"
 },
 {
@@ -786,7 +786,7 @@
 "authors": "S Neupane, H Tripathi, S Mitra, S Bozorgzad, S Mittal, S Rahimi, ...",
 "venue": "IEEE Big Data 2024",
 "year": 2024,
-"cites": 23,
+"cites": 24,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:dTyEYWd-f8wC"
 },
 {
@@ -794,7 +794,7 @@
 "authors": "D Panigrahi, S Mitra, S Neupane, S Mittal, BA Blakely",
 "venue": "IEEE Big Data 2024",
 "year": 2024,
-"cites": 4,
+"cites": 5,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:JoZmwDi-zQgC"
 },
 {
@@ -802,7 +802,7 @@
 "authors": "S Neupane, S Mitra, S Mittal, M Gaur, NA Golilarz, S Rahimi, A Amirlatifi",
 "venue": "ACM Transactions on Computing for Healthcare",
 "year": 2024,
-"cites": 43,
+"cites": 44,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:mvPsJ3kp5DgC"
 },
 {
@@ -818,7 +818,7 @@
 "authors": "A Thompson, A Sommers, A Russell-Gilbert, L Cummins, S Mittal, ...",
 "venue": "IEEE Big Data 2024",
 "year": 2024,
-"cites": 7,
+"cites": 8,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:PELIpwtuRlgC"
 },
 {
@@ -834,7 +834,7 @@
 "authors": "A Russell-Gilbert, A Sommers, A Thompson, L Cummins, S Mittal, ...",
 "venue": "IEEE Big Data 2024",
 "year": 2024,
-"cites": 62,
+"cites": 66,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:_B80troHkn4C"
 },
 {
@@ -850,7 +850,7 @@
 "authors": "HS Al Khatib, S Neupane, H Kumar Manchukonda, NA Golilarz, S Mittal, ...",
 "venue": "Frontiers in Artificial Intelligence 7, 1388479",
 "year": 2024,
-"cites": 66,
+"cites": 68,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:eJXPG6dFmWUC"
 },
 {
@@ -874,7 +874,7 @@
 "authors": "L Cummins, A Sommers, S Mittal, S Rahimi, M Seale, J Jaboure, T Arnold",
 "venue": "IEEE CogMI 2024",
 "year": 2024,
-"cites": 13,
+"cites": 14,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:olpn-zPbct0C"
 },
 {
@@ -882,7 +882,7 @@
 "authors": "IA Fernandez, S Neupane, T Chakraborty, S Mitra, S Mittal, N Pillai, ...",
 "venue": "IEEE CIC 2024",
 "year": 2024,
-"cites": 17,
+"cites": 18,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:bnK-pcrLprsC"
 },
 {
@@ -890,7 +890,7 @@
 "authors": "M Reece, N Rastogi, T Lander, J Dykstra, S Mittal, A Sampson",
 "venue": "Proceedings of the 29th ACM Symposium on Access Control Models and …",
 "year": 2024,
-"cites": 11,
+"cites": 13,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:5ugPr518TE4C"
 },
 {
@@ -914,7 +914,7 @@
 "authors": "S Neupane, E Hossain, J Keith, H Tripathi, F Ghiasi, NA Golilarz, ...",
 "venue": "IEEE Frontiers in Education (IEEE FIE 2024)",
 "year": 2024,
-"cites": 80,
+"cites": 86,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:V3AGJWp-ZtQC"
 },
 {
@@ -922,7 +922,7 @@
 "authors": "L Cummins, A Sommers, SB Ramezani, S Mittal, J Jabour, M Seale, ...",
 "venue": "IEEE Access 2024 12",
 "year": 2024,
-"cites": 224,
+"cites": 244,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:8AbLer7MMksC"
 },
 {
@@ -938,7 +938,7 @@
 "authors": "S Neupane, S Mitra, IA Fernandez, S Saha, S Mittal, J Chen, N Pillai, ...",
 "venue": "IEEE Access 2024",
 "year": 2024,
-"cites": 125,
+"cites": 134,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:B3FOqHPlNUQC"
 },
 {
@@ -946,7 +946,7 @@
 "authors": "DK Gao, A Haverly, S Mittal, J Wu, J Chen",
 "venue": "International Journal of Business Analytics (IJBAN) 11 (1), 19",
 "year": 2024,
-"cites": 63,
+"cites": 64,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:D_sINldO8mEC"
 },
 {
@@ -962,7 +962,7 @@
 "authors": "J Ables, N Childers, W Anderson, S Mittal, S Rahimi, I Banicescu, M Seale",
 "venue": "arXiv preprint arXiv:2401.10207",
 "year": 2024,
-"cites": 17,
+"cites": 18,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:LPZeul_q3PIC"
 },
 {
@@ -994,7 +994,7 @@
 "authors": "A Piplai, A Kotal, S Mohseni, M Gaur, S Mittal, A Joshi",
 "venue": "IEEE Internet Computing 27 (5), 43-48",
 "year": 2023,
-"cites": 86,
+"cites": 92,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:4fKUyHm3Qg0C"
 },
 {
@@ -1026,7 +1026,7 @@
 "authors": "S Neupane, IA Fernandez, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2306.13033",
 "year": 2023,
-"cites": 63,
+"cites": 65,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:tOudhMTPpwUC"
 },
 {
@@ -1058,7 +1058,7 @@
 "authors": "S Mitra, SA Torri, S Mittal",
 "venue": "22nd IEEE International Conference on Trust, Security and Privacy in …",
 "year": 2023,
-"cites": 33,
+"cites": 34,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:738O_yMBCRsC"
 },
 {
@@ -1106,7 +1106,7 @@
 "authors": "W Patterson, I Fernandez, S Neupane, M Parmar, S Mittal, S Rahimi",
 "venue": "ACM ACSAC '22: Annual Computer Security Applications Conference",
 "year": 2022,
-"cites": 6,
+"cites": 8,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:dshw04ExmUIC"
 },
 {
@@ -1122,7 +1122,7 @@
 "authors": "S Neupane, IA Fernandez, W Patterson, S Mittal, S Rahimi",
 "venue": "IEEE International Conference on Collaboration and Internet Computing 2022 …",
 "year": 2022,
-"cites": 19,
+"cites": 20,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:1sJd4Hv_s6UC"
 },
 {
@@ -1146,7 +1146,7 @@
 "authors": "J Ables, T Kirby, W Anderson, S Mittal, S Rahimi, I Banicescu, M Seale",
 "venue": "IEEE Symposium Series on Computational Intelligence (IEEE SSCI 2022)",
 "year": 2022,
-"cites": 47,
+"cites": 51,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:xtRiw3GOFMkC"
 },
 {
@@ -1154,7 +1154,7 @@
 "authors": "S Neupane, J Ables, W Anderson, S Mittal, S Rahimi, I Banicescu, ...",
 "venue": "IEEE Access 2022",
 "year": 2022,
-"cites": 431,
+"cites": 464,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:CHSYGLWDkRkC"
 },
 {
@@ -1162,7 +1162,7 @@
 "authors": "V Cardellini, E Casalicchio, S Iannucci, M Lucantonio, S Mittal, ...",
 "venue": "SoftwareX 19, 101120",
 "year": 2022,
-"cites": 21,
+"cites": 23,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:_xSYboBqXhAC"
 },
 {
@@ -1202,7 +1202,7 @@
 "authors": "S Mitra, A Piplai, S Mittal, A Joshi",
 "venue": "2021 IEEE International Conference on Big Data (Big Data), 3316-3323",
 "year": 2021,
-"cites": 40,
+"cites": 41,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:4OULZ7Gr8RgC"
 },
 {
@@ -1234,7 +1234,7 @@
 "authors": "SSL Chukkapalli, N Pillai, S Mittal, A Joshi",
 "venue": "IEEE Intelligence and Security Informatics (ISI) 2021",
 "year": 2021,
-"cites": 35,
+"cites": 36,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:3s1wT3WcHBgC"
 },
 {
@@ -1290,7 +1290,7 @@
 "authors": "P Ranade, A Piplai, S Mittal, A Joshi, T Finin",
 "venue": "International Joint Conference on Neural Networks 2021 (IJCNN 2021)",
 "year": 2021,
-"cites": 155,
+"cites": 158,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:35N4QoGY0k4C"
 },
 {
@@ -1298,7 +1298,7 @@
 "authors": "SSL Chukkapalli, S Aziz, N Alotaibi, S Mittal, M Gupta, M Abdelsalam",
 "venue": "ACM Workshop on Secure and Trustworthy Cyber-Physical Systems 2021 (SaT-CPS …",
 "year": 2021,
-"cites": 31,
+"cites": 33,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:vV6vV6tmYwMC"
 },
 {
@@ -1306,7 +1306,7 @@
 "authors": "A McDole, M Gupta, M Abdelsalam, S Mittal, M Alazab",
 "venue": "Malware Analysis using Artificial Intelligence and Deep Learning",
 "year": 2021,
-"cites": 50,
+"cites": 52,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:O3NaXMp0MMsC"
 },
 {
@@ -1354,7 +1354,7 @@
 "authors": "M Sills, P Ranade, S Mittal",
 "venue": "2020 IEEE international conference on intelligence and security informatics …",
 "year": 2020,
-"cites": 45,
+"cites": 50,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:lSLTfruPkqcC"
 },
 {
@@ -1378,7 +1378,7 @@
 "authors": "S Sontowski, M Gupta, SSL Chukkapalli, M Abdelsalam, S Mittal, A Joshi, ...",
 "venue": "6th IEEE International Conference on Collaboration and Internet Computing …",
 "year": 2020,
-"cites": 186,
+"cites": 187,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:NMxIlDl6LWMC"
 },
 {
@@ -1402,7 +1402,7 @@
 "authors": "SSL Chukkapalli, S Mittal, M Gupta, M Abdelsalam, A Joshi, R Sandhu, ...",
 "venue": "Ieee Access 8, 164045-164064",
 "year": 2020,
-"cites": 171,
+"cites": 172,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:BqipwSGYUEgC"
 },
 {
@@ -1450,7 +1450,7 @@
 "authors": "M Gupta, M Abdelsalam, S Khorsandroo, S Mittal",
 "venue": "IEEE access 8, 34564-34584",
 "year": 2020,
-"cites": 832,
+"cites": 854,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:r0BpntZqJG4C"
 },
 {
@@ -1458,7 +1458,7 @@
 "authors": "A McDole, M Abdelsalam, M Gupta, S Mittal",
 "venue": "CLOUD 2020",
 "year": 2020,
-"cites": 71,
+"cites": 72,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:j3f4tGmQtD8C"
 },
 {
@@ -1474,7 +1474,7 @@
 "authors": "N Khurana, S Mittal, A Piplai, A Joshi",
 "venue": "2019 IEEE 29th Machine Learning for Signal Processing (MLSP), 1-6",
 "year": 2019,
-"cites": 78,
+"cites": 80,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:Zph67rFs4hoC"
 },
 {
@@ -1482,7 +1482,7 @@
 "authors": "K Joshi, KP Joshi, S Mittal",
 "venue": "2019 IEEE international conference on web services (ICWS), 33-40",
 "year": 2019,
-"cites": 21,
+"cites": 20,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:TQgYirikUcIC"
 },
 {
@@ -1490,7 +1490,7 @@
 "authors": "S Ramapatruni, SN Narayanan, S Mittal, A Joshi, K Joshi",
 "venue": "2019 IEEE 5th Intl Conference on Big Data Security on Cloud (BigDataSecurity …",
 "year": 2019,
-"cites": 114,
+"cites": 115,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:4DMP91E08xMC"
 },
 {
@@ -1498,7 +1498,7 @@
 "authors": "A Pingle, A Piplai, S Mittal, A Joshi, J Holt, R Zak",
 "venue": "International Conference on Advances in Social Networks Analysis and Mining …",
 "year": 2019,
-"cites": 188,
+"cites": 190,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:4TOpqqG69KYC"
 },
 {
@@ -1506,7 +1506,7 @@
 "authors": "S Mittal, A Joshi, T Finin",
 "venue": "arXiv preprint arXiv:1905.02895",
 "year": 2019,
-"cites": 79,
+"cites": 80,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:ULOm3_A8WrAC"
 },
 {
@@ -1578,7 +1578,7 @@
 "authors": "S Mittal, A Gupta, KP Joshi, C Pearce, A Joshi",
 "venue": "2017 IEEE 10th International Conference on Cloud Computing (CLOUD), 684-687",
 "year": 2017,
-"cites": 7,
+"cites": 8,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:Wp0gIr-vW9MC"
 },
 {
@@ -1602,7 +1602,7 @@
 "authors": "KP Joshi, A Gupta, S Mittal, C Pearce, A Joshi, T Finin",
 "venue": "2016 IEEE International Conference on Big Data (Big Data), 482-491",
 "year": 2016,
-"cites": 44,
+"cites": 43,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:-f6ydRqryjwC"
 },
 {
@@ -1626,7 +1626,7 @@
 "authors": "S Mittal, PK Das, V Mulwad, A Joshi, T Finin",
 "venue": "2016 IEEE/ACM International Conference on Advances in Social Networks …",
 "year": 2016,
-"cites": 297,
+"cites": 300,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:L8Ckcad2t8MC"
 },
 {
@@ -1634,7 +1634,7 @@
 "authors": "A Gupta, S Mittal, KP Joshi, C Pearce, A Joshi",
 "venue": "2016 IEEE 9th International Conference on Cloud Computing (CLOUD), 481-488",
 "year": 2016,
-"cites": 19,
+"cites": 18,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:qUcmZB5y_30C"
 },
 {
@@ -1650,7 +1650,7 @@
 "authors": "S Mittal, KP Joshi, C Pearce, A Joshi",
 "venue": "2016 IEEE international conference on cloud engineering (ic2e), 139-142",
 "year": 2016,
-"cites": 40,
+"cites": 41,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:7PzlFSSx8tAC"
 },
 {
@@ -1658,7 +1658,7 @@
 "authors": "SN Narayanan, S Mittal, A Joshi",
 "venue": "arXiv preprint arXiv:1512.08048",
 "year": 2015,
-"cites": 78,
+"cites": 79,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:QIV2ME_5wuYC"
 },
 {
@@ -1694,6 +1694,14 @@
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:HDshCWvjkbEC"
 },
 {
+"title": "Workshop Committee–AICR-ACS 2026",
+"authors": "S Iannucci, R Torlone, M Celino, T Caiazzi, S Albero, M Pizzonia, ...",
+"venue": "",
+"year": null,
+"cites": 0,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HxIicawAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=HxIicawAAAAJ:L7CI7m0gUJcC"
+},
+{
 "title": "RAAD-LLM: adaptive anomaly detection using LLMs and RAG integration",
 "authors": "A Russell-Gilbert",
 "venue": "Mississippi State University, 0",
@@ -1707,8 +1715,8 @@
 "name": "Noorbakhsh Amiri Golilarz",
 "metrics": {
 "Citations": {
-"all": 3614,
-"since": 3128
+"all": 3663,
+"since": 3166
 },
 "h-index": {
 "all": 29,
@@ -1737,6 +1745,30 @@
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:AXPGKjj_ei8C"
 },
 {
+"title": "What questions can your data answer? Evidence-Grounded Question-Answer Datasets from Process Records",
+"authors": "A Abdul-Muumin, H Tripathi, A Chattopadhyay, M Erfan, A Ryan, Y Zi, ...",
+"venue": "arXiv preprint arXiv:2612.10029",
+"year": 2026,
+"cites": 0,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:_B80troHkn4C"
+},
+{
+"title": "Reproducing History Is Not Enough: Intervention-Level Assurance for LLM-Generated Simulators",
+"authors": "A Abdul-Muumin, A Chattopadhyay, N Golilarz, K Roy",
+"venue": "arXiv preprint arXiv:2611.31736",
+"year": 2026,
+"cites": 0,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:tkaPQYYpVKoC"
+},
+{
+"title": "Cognitive Firewall: A Proactive, Zero-Trust, Multi-Gate Framework for LLM Safety",
+"authors": "M Guida, R Shikhhamzayev, S Penchala, S Iannucci, J Li, S Rahimi, ...",
+"venue": "2026 25th International Conference on Machine Learning and Applications (ICMLA)",
+"year": 2026,
+"cites": 2,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:LPZeul_q3PIC"
+},
+{
 "title": "Adaptive Hebbian Memory Routing in Vision Transformers for Few-Shot Learning",
 "authors": "MY Mujawar, NA Golilarz",
 "venue": "2026 25th International Conference on Machine Learning and Applications (ICMLA)",
@@ -1753,11 +1785,19 @@
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:t6usbXjVLHcC"
 },
 {
+"title": "From Convolution to Transformer: A Comparative Study of U-Net Variants for Brain Tumor and Retinal Vessel Segmentation",
+"authors": "K Pham, S Penchala, J Li, A Perkins, NA Golilarz",
+"venue": "2026 IEEE 9th International Conference on Signal and Image Processing …",
+"year": 2026,
+"cites": 0,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:8AbLer7MMksC"
+},
+{
 "title": "Bridging the gap: Toward cognitive autonomy in artificial intelligence",
 "authors": "NA Golilarz, S Penchala, S Rahimi",
 "venue": "2026 ICICT",
 "year": 2026,
-"cites": 6,
+"cites": 7,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:KxtntwgDAa4C"
 },
 {
@@ -1773,7 +1813,7 @@
 "authors": "B Fitzpatrick, NA Golilarz, S Korivand",
 "venue": "2026 25th International Conference on Machine Learning and Applications …",
 "year": 2026,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:WA5NYHcadZ8C"
 },
 {
@@ -1857,11 +1897,11 @@
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:BrmTIyaxlBUC"
 },
 {
-"title": "Gated Activation Steering for Reducing Sycophancy & Hallucination in Medical Question Answering",
+"title": "Gated activation steering for reducing sycophancy & hallucination in medical question answering",
 "authors": "H Tripathi, S Neupane, S Mitra, S Mittal, NA Golilarz, S Rahimi",
 "venue": "arXiv preprint arXiv:2608.23666",
 "year": 2026,
-"cites": 0,
+"cites": 2,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:D_sINldO8mEC"
 },
 {
@@ -1873,20 +1913,12 @@
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:eJXPG6dFmWUC"
 },
 {
-"title": "Cognitive Firewall: A Proactive, Zero-Trust, Multi-Gate Framework for LLM Safety",
-"authors": "M Guida, R Shikhhamzayev, S Penchala, S Iannucci, J Li, S Rahimi, ...",
-"venue": "arXiv preprint arXiv:2607.01277",
-"year": 2026,
-"cites": 2,
-"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:LPZeul_q3PIC"
-},
-{
 "title": "From Convolution to Transformer: A Comparative Study of U-Net Variants for Brain Tumor and Retinal Vessel Segmentation",
 "authors": "K Pham, S Penchala, J Li, A Perkins, NA Golilarz",
 "venue": "arXiv preprint arXiv:2606.22168",
 "year": 2026,
 "cites": 0,
-"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:8AbLer7MMksC"
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:Y5dfb0dijaUC"
 },
 {
 "title": "Where to Bind Matters: Hebbian Fast Weights in Vision Transformers for Few-Shot Character Recognition",
@@ -1901,7 +1933,7 @@
 "authors": "T Akinrele, J Halgren, NA Golilarz, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2606.02791",
 "year": 2026,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:tS2w5q8j5-wC"
 },
 {
@@ -1933,7 +1965,7 @@
 "authors": "S Penchala, SR Kontham, P Bhattacharjee, N Mahmoodi, D Fonseca, ...",
 "venue": "2026 ICICT",
 "year": 2026,
-"cites": 7,
+"cites": 8,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:EUQCXRtRnyEC"
 },
 {
@@ -1965,7 +1997,7 @@
 "authors": "R Patel, H Tripathi, J Stone, N Amiri Golilarz, S Mittal, S Rahimi, ...",
 "venue": "ACM Transactions on AI Security and Privacy",
 "year": 2026,
-"cites": 8,
+"cites": 9,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:VOx2b1Wkg3QC"
 },
 {
@@ -2021,7 +2053,7 @@
 "authors": "M Kansana, E Hossain, S Rahimi, N Amiri Golilarz",
 "venue": "Information 16 (10), 839",
 "year": 2025,
-"cites": 6,
+"cites": 7,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:_xSYboBqXhAC"
 },
 {
@@ -2053,7 +2085,7 @@
 "authors": "R Patel, H Tripathi, J Stone, NA Golilarz, S Mittal, S Rahimi, V Chaudhary",
 "venue": "arXiv preprint arXiv:2506.02032",
 "year": 2025,
-"cites": 14,
+"cites": 16,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:D03iK_w7-QYC"
 },
 {
@@ -2061,7 +2093,7 @@
 "authors": "S Neupane, S Mitra, S Mittal, M Gaur, NA Golilarz, S Rahimi, A Amirlatifi",
 "venue": "ACM Transactions on Computing for Healthcare 6 (2), 1-19",
 "year": 2025,
-"cites": 43,
+"cites": 44,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:ZHo1McVdvXMC"
 },
 {
@@ -2101,7 +2133,7 @@
 "authors": "HS Al Khatib, S Neupane, H Kumar Manchukonda, NA Golilarz, S Mittal, ...",
 "venue": "Frontiers in Artificial Intelligence 7, 1388479",
 "year": 2024,
-"cites": 66,
+"cites": 68,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:g5m5HwL7SMYC"
 },
 {
@@ -2109,7 +2141,7 @@
 "authors": "S Neupane, E Hossain, J Keith, H Tripathi, F Ghiasi, NA Golilarz, ...",
 "venue": "2024 IEEE Frontiers in Education Conference (FIE), 1-9",
 "year": 2024,
-"cites": 80,
+"cites": 86,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:rO6llkc54NcC"
 },
 {
@@ -2117,7 +2149,7 @@
 "authors": "NA Golilarz, E Hossain, A Addeh, KA Rahimi",
 "venue": "arXiv preprint arXiv:2410.09186v3",
 "year": 2024,
-"cites": 4,
+"cites": 5,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:u_35RYKgDlwC"
 },
 {
@@ -2141,7 +2173,7 @@
 "authors": "S Pazouki, NA Golilarz, SM Kazemi-Razi, A Aydeger",
 "venue": "2022 International Conference on Electrical, Computer and Energy …",
 "year": 2022,
-"cites": 7,
+"cites": 8,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:GnPB-g6toBAC"
 },
 {
@@ -2149,7 +2181,7 @@
 "authors": "H Lin, I Ahmadianfar, N Amiri Golilarz, M Jamei, AA Heidari, F Kuang, ...",
 "venue": "Energy Science & Engineering 10 (7), 2035-2064",
 "year": 2022,
-"cites": 32,
+"cites": 33,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:35N4QoGY0k4C"
 },
 {
@@ -2165,7 +2197,7 @@
 "authors": "H Li, ZM Deng, NA Golilarz, CG Soares",
 "venue": "Reliability Engineering & System Safety 215, 107846",
 "year": 2021,
-"cites": 69,
+"cites": 71,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:K3LRdlH-MEoC"
 },
 {
@@ -2173,7 +2205,7 @@
 "authors": "I Ahmadianfar, W Gong, AA Heidari, NA Golilarz, ...",
 "venue": "Energy Reports 7, 3979-3997",
 "year": 2021,
-"cites": 107,
+"cites": 108,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:NaGl4SEjCO4C"
 },
 {
@@ -2189,7 +2221,7 @@
 "authors": "M Yazdi, NA Golilarz, A Nedjati, KA Adesina",
 "venue": "Neural Computing and Applications 33 (13), 7913-7928",
 "year": 2021,
-"cites": 67,
+"cites": 68,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:JV2RwH3_ST0C"
 },
 {
@@ -2197,7 +2229,7 @@
 "authors": "R Kumar, AA Khan, J Kumar, NA Golilarz, S Zhang, Y Ting, C Zheng, ...",
 "venue": "IEEE Sensors Journal 21 (14), 16301-16314",
 "year": 2021,
-"cites": 614,
+"cites": 621,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:J_g5lzvAfSwC"
 },
 {
@@ -2213,7 +2245,7 @@
 "authors": "L Ali, I Wajahat, N Amiri Golilarz, F Keshtkar, SAC Bukhari",
 "venue": "Neural Computing and Applications 33 (7), 2783-2792",
 "year": 2021,
-"cites": 171,
+"cites": 172,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:YOwf2qJgpHMC"
 },
 {
@@ -2229,14 +2261,14 @@
 "authors": "MY Mehmood, A Oad, M Abrar, HM Munir, SF Hasan, HA Muqeet, ...",
 "venue": "Security and communication networks 2021 (1), 5524025",
 "year": 2021,
-"cites": 179,
+"cites": 184,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:RYcK_YlVTxYC"
 },
 {
 "title": "Satellite multispectral and hyperspectral image de-noising with enhanced adaptive generalized Gaussian distribution threshold in the wavelet domain",
 "authors": "NA Golilarz, H Gao, S Pirasteh, M Yazdi, J Zhou, Y Fu",
-"venue": "Remote Sensing 13 (1), 1-16",
-"year": 2021,
+"venue": "Remote Sensing 13 (1), 101",
+"year": 2020,
 "cites": 36,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:dhFuZR0502QC"
 },
@@ -2293,7 +2325,7 @@
 "authors": "J Arshad, R Tariq, S Saleem, AU Rehman, H Munir, N Amiri Golilarz, ...",
 "venue": "Indian Journal of Science and Technology 13 (27), 2811-2822",
 "year": 2020,
-"cites": 55,
+"cites": 56,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:738O_yMBCRsC"
 },
 {
@@ -2301,7 +2333,7 @@
 "authors": "M Mirmozaffari, M Yazdani, A Boskabadi, H Ahady Dolatsara, K Kabirifar, ...",
 "venue": "Applied Sciences 10 (15), 5210",
 "year": 2020,
-"cites": 131,
+"cites": 133,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:SeFeTyx0c_EC"
 },
 {
@@ -2341,7 +2373,7 @@
 "authors": "NA Golilarz, A Addeh, H Gao, L Ali, AM Roshandeh, HM Munir, RU Khan",
 "venue": "IEEE Access 7, 149398-149405",
 "year": 2019,
-"cites": 114,
+"cites": 115,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:3fE2CSJIrl8C"
 },
 {
@@ -2349,7 +2381,7 @@
 "authors": "L Ali, C Zhu, NA Golilarz, A Javeed, M Zhou, Y Liu",
 "venue": "IEEE Access 7, 116480-116489",
 "year": 2019,
-"cites": 173,
+"cites": 172,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:MXK_kJrjxJIC"
 },
 {
@@ -2357,7 +2389,7 @@
 "authors": "RU Khan, X Zhang, R Kumar, A Sharif, NA Golilarz, M Alazab",
 "venue": "Applied Sciences 9 (11), 2375",
 "year": 2019,
-"cites": 194,
+"cites": 196,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:8k81kl-MbHgC"
 },
 {
@@ -2389,7 +2421,7 @@
 "authors": "L Ali, A Niamat, JA Khan, NA Golilarz, X Xingzhong, A Noor, R Nour, ...",
 "venue": "IEEE access 7, 54007-54014",
 "year": 2019,
-"cites": 365,
+"cites": 366,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:vV6vV6tmYwMC"
 },
 {
@@ -2413,7 +2445,7 @@
 "authors": "L Ali, SU Khan, NA Golilarz, I Yakubu, I Qasim, A Noor, R Nour",
 "venue": "Computational and Mathematical Methods in Medicine 2019 (1), 6314328",
 "year": 2019,
-"cites": 124,
+"cites": 126,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:kNdYIx-mwKoC"
 },
 {
@@ -2429,7 +2461,7 @@
 "authors": "N Amiri Golilarz, A Addeh, A Khormali",
 "venue": "ISA Transactions",
 "year": 2018,
-"cites": 163,
+"cites": 165,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aNPnv24AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=aNPnv24AAAAJ:Y0pCki6q_DkC"
 },
 {
@@ -2502,16 +2534,16 @@
 "name": "Shahram Rahimi",
 "metrics": {
 "Citations": {
-"all": 4950,
-"since": 3412
+"all": 5112,
+"since": 3575
 },
 "h-index": {
 "all": 34,
-"since": 27
+"since": 28
 },
 "i10-index": {
-"all": 99,
-"since": 60
+"all": 100,
+"since": 61
 }
 },
 "rows": [
@@ -2536,7 +2568,7 @@
 "authors": "S Mitra, R Patel, S Neupane, S Mittal, MR Rahman, S Rahimi",
 "venue": "arXiv preprint arXiv:2610.07657",
 "year": 2026,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:k_7cPK9k7w8C"
 },
 {
@@ -2620,6 +2652,14 @@
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:SnGPuo6Feq8C"
 },
 {
+"title": "CMDO: A Cognitive Memory-Driven Optimization Algorithm for Adaptive Population-Based Search",
+"authors": "M Yusuf Mujawar, S Rahimi, N Amiri Golilarz",
+"venue": "arXiv e-prints, arXiv: 2609.35657",
+"year": 2026,
+"cites": 0,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:DyXnQzXoVgIC"
+},
+{
 "title": "Evaluating the NIST Bugs Framework Against CWE as a Successor for Automated Vulnerability Classification",
 "authors": "M Nazmul Hoque, S Mitra, S Neupane, S Mittal, S Rahimi",
 "venue": "arXiv e-prints, arXiv: 2609.16433",
@@ -2636,11 +2676,11 @@
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:69ZgNCALVd0C"
 },
 {
-"title": "Gated Activation Steering for Reducing Sycophancy & Hallucination in Medical Question Answering",
+"title": "Gated activation steering for reducing sycophancy & hallucination in medical question answering",
 "authors": "H Tripathi, S Neupane, S Mitra, S Mittal, NA Golilarz, S Rahimi",
 "venue": "arXiv preprint arXiv:2608.23666",
 "year": 2026,
-"cites": 0,
+"cites": 2,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:mWEH9CqjF64C"
 },
 {
@@ -2657,7 +2697,7 @@
 "venue": "arXiv preprint arXiv:2608.13617",
 "year": 2026,
 "cites": 0,
-"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:LXmCCkuhhTsC"
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:qe6vwMD2xtsC"
 },
 {
 "title": "A Taxonomy of Cognitive Capability Gaps in Generative and Agentic AI",
@@ -2674,6 +2714,14 @@
 "year": 2026,
 "cites": 0,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:SGW5VrABaM0C"
+},
+{
+"title": "Visualization-Guided Debug Methodology for Verification of GPU Fixed-Function Pipelines Under Stall Scenarios",
+"authors": "C Tripathi, RK Sharma",
+"venue": "2026 1st International Conference on VLSI Circuits and Systems (ICVCS) 1, 1-5",
+"year": 2026,
+"cites": 15,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:QUX0mv85b1cC"
 },
 {
 "title": "Cognitive Firewall: A Proactive, Zero-Trust, Multi-Gate Framework for LLM Safety",
@@ -2696,7 +2744,7 @@
 "authors": "T Akinrele, J Halgren, NA Golilarz, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2606.02791",
 "year": 2026,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:kzcSZmkxUKAC"
 },
 {
@@ -2744,7 +2792,7 @@
 "authors": "S Mitra, R Patel, S Mittal, MR Rahman, S Rahimi",
 "venue": "arXiv preprint arXiv:2603.09134",
 "year": 2026,
-"cites": 14,
+"cites": 16,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:w1MjKQ0l0TYC"
 },
 {
@@ -2752,7 +2800,7 @@
 "authors": "NA Golilarz, S Penchala, S Rahimi",
 "venue": "International Congress on Information and Communication Technology, 217-228",
 "year": 2026,
-"cites": 6,
+"cites": 7,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:PyEswDtIyv0C"
 },
 {
@@ -2760,7 +2808,7 @@
 "authors": "S Penchala, SR Kontham, P Bhattacharjee, N PMahmoodi, D Fonseca, ...",
 "venue": "International Congress on Information and Communication Technology, 332-346",
 "year": 2026,
-"cites": 7,
+"cites": 8,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:1Ye0OR6EYb4C"
 },
 {
@@ -2784,7 +2832,7 @@
 "authors": "DK Gao, J Chen, S Rahimi",
 "venue": "Sustainability 18 (4), 1750",
 "year": 2026,
-"cites": 0,
+"cites": 3,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:sszUF3NjhM4C"
 },
 {
@@ -2816,7 +2864,7 @@
 "authors": "R Patel, H Tripathi, J Stone, N Amiri Golilarz, S Mittal, S Rahimi, ...",
 "venue": "ACM Transactions on AI Security and Privacy",
 "year": 2026,
-"cites": 8,
+"cites": 9,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:5bg8sr1QxYwC"
 },
 {
@@ -2840,7 +2888,7 @@
 "authors": "D Panigrahi, R Patel, S Mitra, S Mittal, S Rahimi",
 "venue": "2025 IEEE International Conference on Big Data (BigData), 6616-6625",
 "year": 2025,
-"cites": 2,
+"cites": 3,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:QyXJ3EUuO1IC"
 },
 {
@@ -2904,7 +2952,7 @@
 "authors": "M Kansana, E Hossain, S Rahimi, N Amiri Golilarz",
 "venue": "Information 16 (10), 839",
 "year": 2025,
-"cites": 6,
+"cites": 7,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:jFemdcug13IC"
 },
 {
@@ -2912,7 +2960,7 @@
 "authors": "S Mitra, S Neupane, M Duclos, S Mittal, A Piplai, MR Rahman, E Zieglar, ...",
 "venue": "arXiv preprint arXiv:2508.18684",
 "year": 2025,
-"cites": 3,
+"cites": 4,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:DkZNVXde3BIC"
 },
 {
@@ -2920,7 +2968,7 @@
 "authors": "S Mitra, A Bazarov, M Duclos, S Mittal, A Piplai, M Rayhanur Rahman, ...",
 "venue": "arXiv e-prints, arXiv: 2508.18684",
 "year": 2025,
-"cites": 25,
+"cites": 26,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:KaMxkj08jr0C"
 },
 {
@@ -2936,7 +2984,7 @@
 "authors": "R Patel, H Tripathi, J Stone, NA Golilarz, S Mittal, S Rahimi, V Chaudhary",
 "venue": "arXiv preprint arXiv:2506.02032",
 "year": 2025,
-"cites": 14,
+"cites": 16,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:WC9gN4BGCRcC"
 },
 {
@@ -2944,7 +2992,7 @@
 "authors": "J Stone, R Patel, F Ghiasi, S Mittal, S Rahimi",
 "venue": "2025 IEEE Conference on Artificial Intelligence (CAI), 643-650",
 "year": 2025,
-"cites": 25,
+"cites": 28,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:hsZV8lGYWTMC"
 },
 {
@@ -2952,7 +3000,7 @@
 "authors": "HS Al Khatib, S Mittal, S Rahimi, N Marhamati, S Bozorgzad",
 "venue": "2025 IEEE Conference on Artificial Intelligence (CAI), 410-415",
 "year": 2025,
-"cites": 8,
+"cites": 10,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:Br1UauaknNIC"
 },
 {
@@ -2960,7 +3008,7 @@
 "authors": "S Neupane, S Mitra, IA Fernandez, S Mittal, S Rahimi",
 "venue": "2025 IEEE Conference on Artificial Intelligence (CAI), 1070-1077",
 "year": 2025,
-"cites": 13,
+"cites": 15,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:gVv57TyPmFsC"
 },
 {
@@ -2968,7 +3016,7 @@
 "authors": "S Neupane, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2504.17669",
 "year": 2025,
-"cites": 44,
+"cites": 46,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:1yWc8FF-_SYC"
 },
 {
@@ -2976,7 +3024,7 @@
 "authors": "S Neupane, S Mitra, S Mittal, M Gaur, NA Golilarz, S Rahimi, A Amirlatifi",
 "venue": "ACM Transactions on Computing for Healthcare 6 (2), 1-19",
 "year": 2025,
-"cites": 43,
+"cites": 44,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:otzGkya1bYkC"
 },
 {
@@ -3040,7 +3088,7 @@
 "authors": "A Russell-Gilbert",
 "venue": "Mississippi State University",
 "year": 2025,
-"cites": 31,
+"cites": 32,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:XUvXOeBm_78C"
 },
 {
@@ -3064,7 +3112,7 @@
 "authors": "S Neupane, H Tripathi, S Mitra, S Bozorgzad, S Mittal, S Rahimi, ...",
 "venue": "2024 IEEE International Conference on Big Data (BigData), 5050-5059",
 "year": 2024,
-"cites": 23,
+"cites": 24,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:7wO8s98CvbsC"
 },
 {
@@ -3072,7 +3120,7 @@
 "authors": "A Thompson, A Sommers, A Russell-Gilbert, L Cummins, S Mittal, ...",
 "venue": "2024 IEEE International Conference on Big Data (BigData), 4240-4247",
 "year": 2024,
-"cites": 7,
+"cites": 8,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:WHdLCjDvYFkC"
 },
 {
@@ -3080,7 +3128,7 @@
 "authors": "A Russell-Gilbert, A Sommers, A Thompson, L Cummins, S Mittal, ...",
 "venue": "2024 IEEE International Conference on Big Data (BigData), 4194-4203",
 "year": 2024,
-"cites": 62,
+"cites": 66,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:MhiOAD_qIWkC"
 },
 {
@@ -3096,7 +3144,7 @@
 "authors": "S Mitra, S Neupane, T Chakraborty, S Mittal, A Piplai, M Gaur, S Rahimi",
 "venue": "International Symposium on Foundations and Practice of Security, 63-78",
 "year": 2024,
-"cites": 85,
+"cites": 86,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:4xDN1ZYqzskC"
 },
 {
@@ -3136,7 +3184,7 @@
 "authors": "L Cummins, A Sommers, S Mittal, S Rahimi, M Seale, J Jabour, T Arnold",
 "venue": "2024 IEEE 6th International Conference on Cognitive Machine Intelligence …",
 "year": 2024,
-"cites": 13,
+"cites": 14,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:v1_lew4L6wgC"
 },
 {
@@ -3144,7 +3192,7 @@
 "authors": "IA Fernandez, S Neupane, T Chakraborty, S Mitra, S Mittal, N Pillai, ...",
 "venue": "2024 IEEE 10th International Conference on Collaboration and Internet …",
 "year": 2024,
-"cites": 17,
+"cites": 18,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:43bX7VzcjpAC"
 },
 {
@@ -3160,7 +3208,7 @@
 "authors": "HS Al Khatib, S Neupane, H Kumar Manchukonda, NA Golilarz, S Mittal, ...",
 "venue": "Frontiers in Artificial Intelligence 7, 1388479",
 "year": 2024,
-"cites": 66,
+"cites": 68,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:wMgC3FpKEyYC"
 },
 {
@@ -3168,7 +3216,7 @@
 "authors": "S Neupane, E Hossain, J Keith, H Tripathi, F Ghiasi, NA Golilarz, ...",
 "venue": "2024 IEEE Frontiers in Education Conference (FIE), 1-9",
 "year": 2024,
-"cites": 80,
+"cites": 86,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:ubry08Y2EpUC"
 },
 {
@@ -3192,7 +3240,7 @@
 "authors": "L Cummins, A Sommers, SB Ramezani, S Mittal, J Jabour, M Seale, ...",
 "venue": "IEEE access 12, 57574-57602",
 "year": 2024,
-"cites": 224,
+"cites": 244,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:uDGL6kOW6j0C"
 },
 {
@@ -3208,7 +3256,7 @@
 "authors": "S Neupane, S Mitra, IA Fernandez, S Saha, S Mittal, J Chen, N Pillai, ...",
 "venue": "IEEE Access 12, 22072-22097",
 "year": 2024,
-"cites": 125,
+"cites": 134,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:6yz0xqPARnAC"
 },
 {
@@ -3216,7 +3264,7 @@
 "authors": "J Ables, N Childers, W Anderson, S Mittal, S Rahimi, I Banicescu, M Seale",
 "venue": "arXiv preprint arXiv:2401.10207",
 "year": 2024,
-"cites": 17,
+"cites": 18,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:jL-93Qbq4QoC"
 },
 {
@@ -3280,7 +3328,7 @@
 "authors": "A Payandeh, KT Baghaei, P Fayyazsanavi, SB Ramezani, Z Chen, ...",
 "venue": "IEEE Access 11, 137621-137659",
 "year": 2023,
-"cites": 82,
+"cites": 86,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:0CzhzZyukY4C"
 },
 {
@@ -3296,7 +3344,7 @@
 "authors": "S Neupane, IA Fernandez, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2306.13033",
 "year": 2023,
-"cites": 63,
+"cites": 65,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:Bg7qf7VwUHIC"
 },
 {
@@ -3304,8 +3352,8 @@
 "authors": "S Rahimi, A Abdi, N Salari, S Shohaimi, M Naghibeiranvand",
 "venue": "BMC cardiovascular disorders 23 (1), 276",
 "year": 2023,
-"cites": 31,
-"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:L1USKYWJimsC"
+"cites": 32,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:L1USKYWJimsC"
 },
 {
 "title": "A Comparative Study of Continual, Lifelong, and Online Supervised Learning Libraries",
@@ -3313,7 +3361,7 @@
 "venue": "The International FLAIRS Conference Proceedings 36",
 "year": 2023,
 "cites": 1,
-"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:BJbdYPG6LGMC"
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:BJbdYPG6LGMC"
 },
 {
 "title": "Generative local interpretable model-agnostic explanations",
@@ -3328,7 +3376,7 @@
 "authors": "SB Ramezani, L Cummins, B Killen, R Carley, A Amirlatifi, S Rahimi, ...",
 "venue": "Ieee Access 11, 41741-41769",
 "year": 2023,
-"cites": 73,
+"cites": 79,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:5icHVeHT4IsC"
 },
 {
@@ -3344,7 +3392,7 @@
 "authors": "M Nagahisarchoghaei, N Nur, L Cummins, N Nur, MM Karimi, ...",
 "venue": "Electronics 12 (5), 1092",
 "year": 2023,
-"cites": 120,
+"cites": 128,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:gKiMpY-AVTkC"
 },
 {
@@ -3384,7 +3432,7 @@
 "authors": "S Neupane, IA Fernandez, W Patterson, S Mittal, S Rahimi",
 "venue": "2022 IEEE 8th International Conference on Collaboration and Internet …",
 "year": 2022,
-"cites": 19,
+"cites": 20,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:P7Ujq4OLJYoC"
 },
 {
@@ -3392,7 +3440,7 @@
 "authors": "J Ables, T Kirby, W Anderson, S Mittal, S Rahimi, I Banicescu, M Seale",
 "venue": "2022 IEEE Symposium Series on Computational Intelligence (SSCI), 404-412",
 "year": 2022,
-"cites": 47,
+"cites": 51,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:HeT0ZceujKMC"
 },
 {
@@ -3416,7 +3464,7 @@
 "authors": "W Patterson, I Fernandez, S Neupane, M Parmar, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2210.14018",
 "year": 2022,
-"cites": 6,
+"cites": 8,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:_OXeSy2IsFwC"
 },
 {
@@ -3424,7 +3472,7 @@
 "authors": "A Senanayaka, A Al Mamun, G Bond, W Tian, H Wang, S Fuller, TC Falls, ...",
 "venue": "International Journal of Prognostics and Health Management 13 (2)",
 "year": 2022,
-"cites": 24,
+"cites": 26,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:8xutWZnSdmoC"
 },
 {
@@ -3432,7 +3480,7 @@
 "authors": "T Lei, P Chintam, C Luo, S Rahimi",
 "venue": "2022 IEEE Fifth International Conference on Artificial Intelligence and …",
 "year": 2022,
-"cites": 28,
+"cites": 32,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:Aul-kAQHnToC"
 },
 {
@@ -3456,7 +3504,7 @@
 "authors": "S NEUPANE, S ABLES, JESSE, ANDERSON, WILLIAM, MITTAL, ...",
 "venue": "IEEE Access",
 "year": 2022,
-"cites": 431,
+"cites": 464,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:mNrWkgRL2YcC"
 },
 {
@@ -3464,7 +3512,7 @@
 "authors": "M Alizadeh, S Rahimi, J Ma",
 "venue": "Expert Systems with Applications 194, 116515",
 "year": 2022,
-"cites": 38,
+"cites": 40,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:umqufdRvDiIC"
 },
 {
@@ -3544,7 +3592,7 @@
 "authors": "T Lei, C Luo, T Sellers, S Rahimi",
 "venue": "Intelligent Systems with Applications 12, 200053",
 "year": 2021,
-"cites": 54,
+"cites": 56,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:DUooU5lO8OsC"
 },
 {
@@ -3568,7 +3616,7 @@
 "authors": "E Jayaraman, T Lei, S Rahimi, S Cheng, C Luo",
 "venue": "International Conference on Swarm Intelligence, 73-84",
 "year": 2021,
-"cites": 27,
+"cites": 29,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:6ZxmRoH8BuwC"
 },
 {
@@ -3624,7 +3672,7 @@
 "authors": "T Lei, C Luo, JE Ball, S Rahimi",
 "venue": "2020 IEEE congress on evolutionary computation (CEC), 1-6",
 "year": 2020,
-"cites": 52,
+"cites": 53,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:_5tno0g5mFcC"
 },
 {
@@ -3632,7 +3680,7 @@
 "authors": "SB Ramezani, A Sommers, HK Manchukonda, S Rahimi, A Amirlatifi",
 "venue": "2020 International joint conference on neural networks (IJCNN), 1-8",
 "year": 2020,
-"cites": 193,
+"cites": 200,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:8d8msizDQcsC"
 },
 {
@@ -3648,7 +3696,7 @@
 "authors": "RK Raj, CJ Romanowski, J Impagliazzo, SG Aly, BA Becker, J Chen, ...",
 "venue": "Proceedings of the Working Group Reports on Innovation and Technology in …",
 "year": 2020,
-"cites": 65,
+"cites": 69,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:anf4URPfarAC"
 },
 {
@@ -3800,7 +3848,7 @@
 "authors": "A Laleh, R Shahram",
 "venue": "2017 16th IEEE international conference on machine learning and applications …",
 "year": 2017,
-"cites": 35,
+"cites": 36,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:MLfJN-KU85MC"
 },
 {
@@ -3816,7 +3864,7 @@
 "authors": "S Rahimi, S Bozorgzadeh, Z Eftekhari",
 "venue": "US Patent App. 15/159,310",
 "year": 2017,
-"cites": 21,
+"cites": 18,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:XD-gHx7UXLsC"
 },
 {
@@ -3920,7 +3968,7 @@
 "authors": "P Patel, ES Khorasani, S Rahimi",
 "venue": "Soft Computing 20 (4), 1341-1364",
 "year": 2016,
-"cites": 46,
+"cites": 47,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:eMMeJKvmdy0C"
 },
 {
@@ -4098,22 +4146,6 @@
 "year": 2013,
 "cites": 6,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:D_sINldO8mEC"
-},
-{
-"title": "Towards retranslation of fuzzy values in computing with words",
-"authors": "N Marhamati, P Patel, ES Khorasani, S Rahimi",
-"venue": "2013 Joint IFSA World Congress and NAFIPS Annual Meeting (IFSA/NAFIPS), 922-928",
-"year": 2013,
-"cites": 1,
-"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:CHSYGLWDkRkC"
-},
-{
-"title": "Vulnerability scrying method for software vulnerability discovery prediction without a vulnerability database",
-"authors": "S Rahimi, M Zargham",
-"venue": "IEEE Transactions on Reliability 62 (2), 395-407",
-"year": 2013,
-"cites": 86,
-"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cRqh6lwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=cRqh6lwAAAAJ:K3LRdlH-MEoC"
 }
 ]
 },
@@ -4121,8 +4153,8 @@
 "name": "Raj Patel",
 "metrics": {
 "Citations": {
-"all": 77,
-"since": 77
+"all": 87,
+"since": 87
 },
 "h-index": {
 "all": 4,
@@ -4139,7 +4171,7 @@
 "authors": "S Mitra, R Patel, S Neupane, S Mittal, MR Rahman, S Rahimi",
 "venue": "arXiv preprint arXiv:2610.07657",
 "year": 2026,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2qoIGecAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=2qoIGecAAAAJ:M3ejUd6NZC8C"
 },
 {
@@ -4171,7 +4203,7 @@
 "authors": "S Mitra, R Patel, S Mittal, MR Rahman, S Rahimi",
 "venue": "arXiv preprint arXiv:2603.09134",
 "year": 2026,
-"cites": 14,
+"cites": 16,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2qoIGecAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=2qoIGecAAAAJ:Y0pCki6q_DkC"
 },
 {
@@ -4187,7 +4219,7 @@
 "authors": "R Patel, H Tripathi, J Stone, N Amiri Golilarz, S Mittal, S Rahimi, ...",
 "venue": "ACM Transactions on AI Security and Privacy",
 "year": 2026,
-"cites": 21,
+"cites": 24,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2qoIGecAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=2qoIGecAAAAJ:eQOLeE2rZwMC"
 },
 {
@@ -4211,7 +4243,7 @@
 "authors": "D Panigrahi, R Patel, S Mitra, S Mittal, S Rahimi",
 "venue": "2025 IEEE International Conference on Big Data (BigData), 6616-6625",
 "year": 2025,
-"cites": 2,
+"cites": 3,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2qoIGecAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=2qoIGecAAAAJ:W7OEmFMy1HYC"
 },
 {
@@ -4219,7 +4251,7 @@
 "authors": "S Stone, Jasper and Patel, Raj and Ghiasi, Farbod and Mittal, Sudip and Rahimi",
 "venue": "2025 IEEE Conference on Artificial Intelligence (CAI), 643-650",
 "year": 2025,
-"cites": 25,
+"cites": 28,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2qoIGecAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=2qoIGecAAAAJ:u5HHmVD_uO8C"
 }
 ]
@@ -4228,8 +4260,8 @@
 "name": "HIMANSHU TRIPATHI",
 "metrics": {
 "Citations": {
-"all": 154,
-"since": 154
+"all": 166,
+"since": 166
 },
 "h-index": {
 "all": 5,
@@ -4242,11 +4274,11 @@
 },
 "rows": [
 {
-"title": "Gated Activation Steering for Reducing Sycophancy & Hallucination in Medical Question Answering",
+"title": "Gated activation steering for reducing sycophancy & hallucination in medical question answering",
 "authors": "H Tripathi, S Neupane, S Mitra, S Mittal, NA Golilarz, S Rahimi",
 "venue": "arXiv preprint arXiv:2608.23666",
 "year": 2026,
-"cites": 0,
+"cites": 2,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:pyW8ca7W8N0C"
 },
 {
@@ -4326,7 +4358,7 @@
 "authors": "R Patel, H Tripathi, J Stone, NA Golilarz, S Mittal, S Rahimi, V Chaudhary",
 "venue": "arXiv preprint arXiv:2506.02032",
 "year": 2025,
-"cites": 21,
+"cites": 24,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:Y0pCki6q_DkC"
 },
 {
@@ -4342,7 +4374,7 @@
 "authors": "S Neupane, H Tripathi, S Mitra, S Bozorgzad, S Mittal, S Rahimi, ...",
 "venue": "2024 IEEE International Conference on Big Data (BigData), 5050-5059",
 "year": 2024,
-"cites": 23,
+"cites": 24,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:Tyk-4Ss8FVUC"
 },
 {
@@ -4350,7 +4382,7 @@
 "authors": "S Neupane, E Hossain, J Keith, H Tripathi, F Ghiasi, NA Golilarz, ...",
 "venue": "2024 IEEE Frontiers in Education Conference (FIE), 1-9",
 "year": 2024,
-"cites": 80,
+"cites": 86,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:IjCSPb-OGe4C"
 },
 {
@@ -4431,8 +4463,8 @@
 "name": "Shaswata Mitra",
 "metrics": {
 "Citations": {
-"all": 548,
-"since": 548
+"all": 575,
+"since": 575
 },
 "h-index": {
 "all": 12,
@@ -4449,7 +4481,7 @@
 "authors": "S Mitra, R Patel, S Neupane, S Mittal, MR Rahman, S Rahimi",
 "venue": "IEEE ACSAC-W 2026",
 "year": 2026,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:7PzlFSSx8tAC"
 },
 {
@@ -4473,7 +4505,7 @@
 "authors": "H Tripathi, S Neupane, S Mitra, S Mittal, N Amiri Golilarz, S Rahimi",
 "venue": "https://arxiv.org/abs/2608.23666",
 "year": 2026,
-"cites": 0,
+"cites": 2,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:mVmsd5A6BfQC"
 },
 {
@@ -4513,15 +4545,15 @@
 "authors": "M Tamanna, S Mitra, M Erfan, A Ryan, S Mittal, L Williams, MR Rahman",
 "venue": "arXiv preprint arXiv:2604.02377",
 "year": 2026,
-"cites": 6,
+"cites": 7,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:4TOpqqG69KYC"
 },
 {
 "title": "AgenticCyOps: Securing Multi-Agentic AI Integration in Enterprise Cyber Operations",
 "authors": "S Mitra, R Patel, S Mittal, MR Rahman, S Rahimi",
-"venue": "arXiv preprint arXiv:2603.09134",
+"venue": "IEEE BigData-W 2026",
 "year": 2026,
-"cites": 14,
+"cites": 16,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:_kc_bZDykSQC"
 },
 {
@@ -4529,7 +4561,7 @@
 "authors": "D Panigrahi, R Patel, S Mitra, S Mittal, S Rahimi",
 "venue": "IEEE Big Data 2025",
 "year": 2025,
-"cites": 2,
+"cites": 3,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:Zph67rFs4hoC"
 },
 {
@@ -4537,7 +4569,7 @@
 "authors": "S Mitra, S Neupane, M Duclos, S Mittal, A Piplai, R Rahman, E Zieglar, ...",
 "venue": "IEEE CIC 2026",
 "year": 2025,
-"cites": 28,
+"cites": 30,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:KlAtU1dfN6UC"
 },
 {
@@ -4545,7 +4577,7 @@
 "authors": "S Neupane, S Mitra, IA Fernandez, S Mittal, S Rahimi",
 "venue": "2025 IEEE CAI, 1070-1077",
 "year": 2025,
-"cites": 13,
+"cites": 15,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:MXK_kJrjxJIC"
 },
 {
@@ -4561,7 +4593,7 @@
 "authors": "S Neupane, H Tripathi, S Mitra, S Bozorgzad, S Mittal, S Rahimi, ...",
 "venue": "IEEE BigData 2024",
 "year": 2024,
-"cites": 23,
+"cites": 24,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:roLk4NBRz8UC"
 },
 {
@@ -4569,7 +4601,7 @@
 "authors": "D Panigrahi, S Mitra, S Neupane, S Mittal, B Blakely",
 "venue": "IEEE Big Data 2024",
 "year": 2024,
-"cites": 4,
+"cites": 5,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:LkGwnXOMwfcC"
 },
 {
@@ -4585,7 +4617,7 @@
 "authors": "IA Fernandez, S Neupane, T Chakraborty, S Mitra, S Mittal, N Pillai, ...",
 "venue": "IEEE CIC 2024",
 "year": 2024,
-"cites": 17,
+"cites": 18,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:YsMSGLbcyi4C"
 },
 {
@@ -4593,7 +4625,7 @@
 "authors": "S Neupane, S Mitra, S Mittal, N Amiri Golilarz, S Rahimi, A Amirlatifi",
 "venue": "ACM Transactions on Computing for Healthcare",
 "year": 2024,
-"cites": 43,
+"cites": 44,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:W7OEmFMy1HYC"
 },
 {
@@ -4601,7 +4633,7 @@
 "authors": "S Mitra, S Neupane, T Chakraborty, S Mittal, A Piplai, M Gaur, S Rahimi",
 "venue": "FPS 2024",
 "year": 2024,
-"cites": 86,
+"cites": 87,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:Y0pCki6q_DkC"
 },
 {
@@ -4641,7 +4673,7 @@
 "authors": "S Neupane, S Mitra, IA Fernandez, S Saha, S Mittal, J Chen, N Pillai, ...",
 "venue": "IEEE Access 12",
 "year": 2023,
-"cites": 132,
+"cites": 141,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:UeHWp8X0CEIC"
 },
 {
@@ -4657,7 +4689,7 @@
 "authors": "S Mitra, S Torri, S Mittal",
 "venue": "IEEE TrustCom 2023",
 "year": 2023,
-"cites": 33,
+"cites": 34,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:2osOgNQ5qMEC"
 },
 {
@@ -4689,7 +4721,7 @@
 "authors": "S Mitra, A Piplai, S Mittal, A Joshi",
 "venue": "IEEE Big Data 2021",
 "year": 2021,
-"cites": 40,
+"cites": 41,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=drsx2nkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=drsx2nkAAAAJ:u5HHmVD_uO8C"
 },
 {
@@ -4706,8 +4738,8 @@
 "name": "Taye Akinrele",
 "metrics": {
 "Citations": {
-"all": 2,
-"since": 2
+"all": 3,
+"since": 3
 },
 "h-index": {
 "all": 1,
@@ -4740,7 +4772,7 @@
 "authors": "T Akinrele, J Halgren, NA Golilarz, S Mittal, S Rahimi",
 "venue": "arXiv preprint arXiv:2606.02791",
 "year": 2026,
-"cites": 0,
+"cites": 1,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ZtndUIAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=ZtndUIAAAAAJ:9yKSN-GCB0IC"
 },
 {
@@ -4808,8 +4840,8 @@
 "name": "Maryam Akhavan Aghdam",
 "metrics": {
 "Citations": {
-"all": 403,
-"since": 359
+"all": 410,
+"since": 366
 },
 "h-index": {
 "all": 5,
@@ -4834,7 +4866,7 @@
 "authors": "MA Aghdam, S Bozdag, F Saeed, ...",
 "venue": "Brain informatics 12 (1), 8",
 "year": 2025,
-"cites": 78,
+"cites": 82,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xe0N6H8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=xe0N6H8AAAAJ:kNdYIx-mwKoC"
 },
 {
@@ -4866,7 +4898,7 @@
 "authors": "MA Aghdam, S Bozdag, F Saeed",
 "venue": "2024 IEEE International Symposium on Biomedical Imaging (ISBI), 1-4",
 "year": 2024,
-"cites": 16,
+"cites": 18,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xe0N6H8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=xe0N6H8AAAAJ:Y0pCki6q_DkC"
 },
 {
@@ -4882,7 +4914,7 @@
 "authors": "M Akhavan Aghdam, A Sharifi, MM Pedram",
 "venue": "Journal of digital imaging 31 (6), 895-903",
 "year": 2018,
-"cites": 183,
+"cites": 184,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xe0N6H8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=xe0N6H8AAAAJ:u5HHmVD_uO8C"
 }
 ]
@@ -4905,20 +4937,12 @@
 },
 "rows": [
 {
-"title": "The PHP2Shell Vulnerability: A Technical Review of Critical RCE Flaws CVE-2026-109618 and CVE-2026-109619",
-"authors": "S Neupane, S Khatiwada",
-"venue": "Available at SSRN 7675640",
-"year": 2026,
-"cites": 0,
-"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zAPCf5gAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=zAPCf5gAAAAJ:Tyk-4Ss8FVUC"
-},
-{
 "title": "Ontology-Grounded Detection of Inter-Agent Contradiction in Multi-Agent Clinical Hand-off Pipelines",
 "authors": "S Neupane, S Khatiwada",
 "venue": "Available at SSRN 7496218",
 "year": 2026,
 "cites": 0,
-"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zAPCf5gAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=zAPCf5gAAAAJ:qjMakFHDy7sC"
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zAPCf5gAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=zAPCf5gAAAAJ:Y0pCki6q_DkC"
 },
 {
 "title": "Detecting and mitigating sql injection vulnerabilities in web applications",
@@ -4935,6 +4959,145 @@
 "year": 2016,
 "cites": 0,
 "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zAPCf5gAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=zAPCf5gAAAAJ:UeHWp8X0CEIC"
+}
+]
+},
+"OIacCjAAAAAJ": {
+"name": "Logan Cummins",
+"metrics": {
+"Citations": {
+"all": 626,
+"since": 625
+},
+"h-index": {
+"all": 8,
+"since": 8
+},
+"i10-index": {
+"all": 8,
+"since": 8
+}
+},
+"rows": [
+{
+"title": "A Systematic, Taxonomy-Guided Survey of Predictive Maintenance in Robotic Systems: Fault Detection, Diagnosis, Prognosis, and Fault-Tolerant Control",
+"authors": "N Pillai, L Cummins, S Mittal, NA Golilarz, S Rahimi, A Perkins",
+"venue": "Preprints",
+"year": 2026,
+"cites": 0,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:WHdLCjDvYFkC"
+},
+{
+"title": "parHSOM: A novel parallel Hierarchical Self-Organizing Map implementation",
+"authors": "RE Lane",
+"venue": "Mississippi State University",
+"year": 2026,
+"cites": 0,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:MhiOAD_qIWkC"
+},
+{
+"title": "Multivariate data augmentation for predictive maintenance using diffusion",
+"authors": "A Thompson, A Sommers, A Russell-Gilbert, L Cummins, S Mittal, ...",
+"venue": "2024 IEEE International Conference on Big Data (BigData), 4240-4247",
+"year": 2024,
+"cites": 8,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:IaI1MmNe2tcC"
+},
+{
+"title": "Aad-llm: Adaptive anomaly detection using large language models",
+"authors": "A Russell-Gilbert, A Sommers, A Thompson, L Cummins, S Mittal, ...",
+"venue": "2024 IEEE International Conference on Big Data (BigData), 4194-4203",
+"year": 2024,
+"cites": 66,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:j7_hQOaDUrUC"
+},
+{
+"title": "Generating Synthetic Time Series Data for Cyber-Physical Systems",
+"authors": "A Sommers, SB Ramezani, L Cummins, S Mittal, S Rahimi, M Seale, ...",
+"venue": "2024 IEEE 10th World Forum on Internet of Things (WF-IoT), 1-7",
+"year": 2024,
+"cites": 2,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:IRz6iEL74y4C"
+},
+{
+"title": "Explainable anomaly detection: Counterfactual driven what-if analysis",
+"authors": "L Cummins, A Sommers, S Mittal, S Rahimi, M Seale, J Jabour, T Arnold",
+"venue": "2024 IEEE 6th International Conference on Cognitive Machine Intelligence …",
+"year": 2024,
+"cites": 14,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:7BrZ7Jt4UNcC"
+},
+{
+"title": "A survey of transformer enabled time series synthesis",
+"authors": "A Sommers, L Cummins, S Mittal, S Rahimi, M Seale, J Jaboure, T Arnold",
+"venue": "2024 IEEE 10th International Conference on Collaboration and Internet …",
+"year": 2024,
+"cites": 16,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:PaBasH6fAo0C"
+},
+{
+"title": "Explainable predictive maintenance: A survey of current methods, challenges and opportunities",
+"authors": "L Cummins, A Sommers, SB Ramezani, S Mittal, J Jabour, M Seale, ...",
+"venue": "IEEE access 12, 57574-57602",
+"year": 2024,
+"cites": 252,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:WJVC3Jt7v1AC"
+},
+{
+"title": "A Comparative Study of Continual, Lifelong, and Online Supervised Learning Libraries",
+"authors": "N Cummins, B Killen, SB Ramezani, S Rahimi, M Seale, S Mittal",
+"venue": "The International FLAIRS Conference Proceedings 36",
+"year": 2023,
+"cites": 1,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:bFI3QPDXJZMC"
+},
+{
+"title": "Generative local interpretable model-agnostic explanations",
+"authors": "M Nagahisarchoghaei, MM Karimi, S Rahimi, L Cummins, G Ghanbari",
+"venue": "The International FLAIRS Conference Proceedings 36",
+"year": 2023,
+"cites": 18,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:f2IySw72cVMC"
+},
+{
+"title": "Scalability, explainability and performance of data-driven algorithms in predicting the remaining useful life: A comprehensive review",
+"authors": "SB Ramezani, L Cummins, B Killen, R Carley, A Amirlatifi, S Rahimi, ...",
+"venue": "Ieee Access 11, 41741-41769",
+"year": 2023,
+"cites": 79,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:D03iK_w7-QYC"
+},
+{
+"title": "An empirical survey on explainable ai technologies: Recent trends, use-cases, and categories from technical and application perspectives",
+"authors": "M Nagahisarchoghaei, N Nur, L Cummins, N Nur, MM Karimi, ...",
+"venue": "Electronics 12 (5), 1092",
+"year": 2023,
+"cites": 128,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:pyW8ca7W8N0C"
+},
+{
+"title": "Similarity based methods for faulty pattern detection in predictive maintenance",
+"authors": "SB Ramezani, L Cummins, B Killen, R Carley, S Rahimi, M Seale",
+"venue": "2021 International Conference on Computational Science and Computational …",
+"year": 2021,
+"cites": 8,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:d1gkVwhDpl0C"
+},
+{
+"title": "A survey of HMM-based algorithms in machinery fault prediction",
+"authors": "SB Ramezani, B Killen, L Cummins, S Rahimi, A Amirlatifi, M Seale",
+"venue": "2021 IEEE symposium series on computational intelligence (SSCI), 1-9",
+"year": 2021,
+"cites": 26,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:u-x6o8ySG0sC"
+},
+{
+"title": "Deep learning approaches to remaining useful life prediction: a survey",
+"authors": "L Cummins, B Killen, K Thomas, P Barrett, S Rahimi, M Seale",
+"venue": "2021 ieee symposium series on computational intelligence (ssci), 1-9",
+"year": 2021,
+"cites": 8,
+"url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OIacCjAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=OIacCjAAAAAJ:u5HHmVD_uO8C"
 }
 ]
 }

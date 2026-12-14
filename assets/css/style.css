@@ -941,3 +941,11 @@ a.news-item__headline:hover { color: var(--accent); text-decoration: underline; 
 @media (max-width: 560px) {
   .news-item, .news-list--card .news-item { grid-template-columns: 1fr; gap: 4px; }
 }
+
+/* Campus label on People cards (joint UA + MSU lab) */
+.person__campus { font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 2px; }
+
+/* "PATENT LAB" in the Home hero and the nav brand: LAB in a light weight, as in the logo lockup */
+.hero__word--lab { font-size: clamp(2.6rem, 13vw, 12.5rem); white-space: nowrap; }
+.hero__lab { font-weight: 300; letter-spacing: -.03em; }
+.brand__lab { font-weight: 300; margin-left: -2px; }

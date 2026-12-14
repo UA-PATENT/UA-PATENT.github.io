@@ -37,6 +37,7 @@
   }
 
   var metrics = {};
+  var CAMPUS = { ua: 'Alabama', msu: 'Mississippi State' };
 
   function fmt(n) { return Number(n).toLocaleString('en-US'); }
 
@@ -50,6 +51,7 @@
     return '<li class="person reveal" style="--d:' + (i % 4) * 0.06 + 's">' +
       portrait(p, i < 4) +
       '<div class="person__body">' +
+        (CAMPUS[p.campus] ? '<p class="person__campus person__campus--' + esc(p.campus) + '">' + CAMPUS[p.campus] + '</p>' : '') +
         '<h3 class="person__name">' + esc(p.name) + '</h3>' +
         '<p class="person__role">' + esc(p.role || '') + '</p>' +
         (p.office ? '<p class="person__office">' + esc(p.office) + '</p>' : '') +
