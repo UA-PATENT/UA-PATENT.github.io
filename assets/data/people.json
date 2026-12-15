@@ -145,7 +145,8 @@
    "email": "makhavanaghdam@crimson.ua.edu",
    "scholar": "https://scholar.google.com/citations?user=xe0N6H8AAAAJ&hl=en",
    "linkedin": "https://www.linkedin.com/in/maryam-akhavan-aghdam/",
-   "campus": "ua"
+   "campus": "ua",
+   "github": "https://github.com/maryam-akhavan-aghdam"
   },
   {
    "name": "Sagar Neupane",
@@ -184,13 +185,15 @@
   },
   {
    "name": "Charlotte Crowell",
-   "role": "Undergraduate Researcher",
+   "role": "MS Student",
    "interests": "Agentic AI, AI in education, and machine learning",
-   "group": "ug",
+   "group": "ms",
    "email": "cecrowell@crimson.ua.edu",
    "scholar": "https://scholar.google.com/citations?user=l-qKGlsAAAAJ&hl=en",
    "linkedin": "https://www.linkedin.com/in/charlottecrowell/",
-   "campus": "ua"
+   "campus": "ua",
+   "github": "https://github.com/Charlotte-Crowell",
+   "photo": "assets/img/people/charlotte-crowell"
   }
  ]
 }

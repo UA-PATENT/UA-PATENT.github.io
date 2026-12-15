@@ -79,7 +79,7 @@
     }));
     var people = get('assets/data/people.json', 'json').then(function (d) {
       return d.people.map(function (p) {
-        var campus = p.campus === 'msu' ? 'Mississippi State' : 'Alabama';
+        var campus = p.campus === 'msu' ? 'Mississippi State University (MSU)' : 'The University of Alabama (UA)';
         return { type: 'Person', title: p.name, text: [p.role, p.interests, campus].filter(Boolean).join(' · '),
                  href: url('people.html?campus=' + (p.campus || 'ua') + '#g-' + p.group) };
       });

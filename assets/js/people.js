@@ -37,9 +37,30 @@
   }
 
   var metrics = {};
-  var CAMPUS = { ua: 'Alabama', msu: 'Mississippi State' };
+  var CAMPUS = {
+    ua: { abbr: 'UA', name: 'The University of Alabama' },
+    msu: { abbr: 'MSU', name: 'Mississippi State University' }
+  };
+  /* Students are listed by last name. The last name is everything after the first name ("Maryam Akhavan Aghdam" → "Akhavan Aghdam");
+     set "lastName" in people.json when that rule is wrong, e.g. for a middle name. Faculty and staff keep the order in people.json. */
+  var STUDENT_GROUPS = { phd: 1, ms: 1, ug: 1 };
+  function lastName(p) {
+    if (p.lastName) return p.lastName;
+    var words = p.name.replace(/^(Dr|Prof)\.?\s+/i, '').trim().split(/\s+/);
+    return words.length > 1 ? words.slice(1).join(' ') : words[0];
+  }
+  function byLastName(a, b) {
+    return lastName(a).localeCompare(lastName(b), 'en', { sensitivity: 'base' }) || a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
+  }
 
   function fmt(n) { return Number(n).toLocaleString('en-US'); }
+
+  /* Affiliation on every card: a UA or MSU badge and the university's full name (campus defaults to UA) */
+  function affiliation(p) {
+    var key = CAMPUS[p.campus] ? p.campus : 'ua', c = CAMPUS[key];
+    return '<p class="person__campus"><span class="campus-badge campus-badge--' + key + '" aria-hidden="true">' + c.abbr + '</span>' +
+      '<span class="sr-only">Affiliation: </span>' + c.name + '</p>';
+  }
 
   function card(p, i) {
     var links = ['email', 'scholar', 'linkedin', 'github', 'website']
@@ -51,7 +72,7 @@
     return '<li class="person reveal" style="--d:' + (i % 4) * 0.06 + 's">' +
       portrait(p, i < 4) +
       '<div class="person__body">' +
-        (CAMPUS[p.campus] ? '<p class="person__campus person__campus--' + esc(p.campus) + '">' + CAMPUS[p.campus] + '</p>' : '') +
+        affiliation(p) +
         '<h3 class="person__name">' + esc(p.name) + '</h3>' +
         '<p class="person__role">' + esc(p.role || '') + '</p>' +
         (p.interests ? '<p class="person__interests"><span class="sr-only">Research interests: </span>' + esc(p.interests) + '</p>' : '') +
@@ -73,6 +94,7 @@
     if (count) count.textContent = shown.length + (campus === 'all' ? ' people across both campuses' : ' people at ' + (campus === 'ua' ? 'The University of Alabama' : 'Mississippi State University'));
     mount.innerHTML = data.groups.map(function (g) {
       var members = shown.filter(function (p) { return p.group === g.id; });
+      if (STUDENT_GROUPS[g.id]) members.sort(byLastName);
       if (!members.length) return '';
       return '<section class="people-group" aria-labelledby="g-' + g.id + '">' +
         '<div class="people-group__head reveal"><h2 id="g-' + g.id + '">' + esc(g.title) + '</h2><span>' + String(members.length).padStart(2, '0') + '</span></div>' +
