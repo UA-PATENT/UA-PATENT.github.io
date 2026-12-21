@@ -351,7 +351,7 @@ a.card:hover { transform: translateY(-4px); border-color: var(--border-strong); 
 .method { padding: 28px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); }
 .method h3 { font-size: 1.2rem; margin-bottom: 8px; }
 .method p { color: var(--muted); font-size: .95rem; }
-@media (max-width: 900px) { .methods { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 900px) { .methods { grid-template-columns: 1fr 1fr; } .methods > .method:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (max-width: 600px) { .methods { grid-template-columns: 1fr; } }
 
 /* ---------- People ---------- */
@@ -361,6 +361,7 @@ a.card:hover { transform: translateY(-4px); border-color: var(--border-strong); 
 .people-group__head span { color: var(--muted); font-family: var(--mono); font-size: .85rem; }
 .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 28px 20px; }
 .people--faculty { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.people--faculty .person--row-start { grid-column-start: 1; }
 @media (max-width: 600px) {
   .people, .people--faculty { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
   .person__name { font-size: 1rem; }

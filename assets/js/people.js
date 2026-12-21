@@ -69,7 +69,7 @@
     var sid = /user=([\w-]+)/.exec(p.scholar || '');
     var m = sid && metrics[sid[1]];
     var stats = m ? '<p class="person__stats" title="Google Scholar, all time"><span><b>' + fmt(m.citations) + '</b> citations</span><span><b>' + m.hIndex + '</b> h-index</span></p>' : '';
-    return '<li class="person reveal" style="--d:' + (i % 4) * 0.06 + 's">' +
+    return '<li class="person' + (p.rowStart ? ' person--row-start' : '') + ' reveal" style="--d:' + (i % 4) * 0.06 + 's">' +
       portrait(p, i < 4) +
       '<div class="person__body">' +
         affiliation(p) +
@@ -96,6 +96,15 @@
       var members = shown.filter(function (p) { return p.group === g.id; });
       if (STUDENT_GROUPS[g.id]) members.sort(byLastName);
       if (!members.length) return '';
+      /* Faculty: the lab leads ("lead": true) share the first row, in people.json order; the rest of the faculty
+         start on the next row, sorted by last name */
+      if (g.id === 'faculty') {
+        var leads = members.filter(function (p) { return p.lead; });
+        var rest = members.filter(function (p) { return !p.lead; }).sort(byLastName);
+        members = leads.concat(rest).map(function (p, k) {
+          return Object.assign({}, p, { rowStart: leads.length > 0 && k === leads.length });
+        });
+      }
       return '<section class="people-group" aria-labelledby="g-' + g.id + '">' +
         '<div class="people-group__head reveal"><h2 id="g-' + g.id + '">' + esc(g.title) + '</h2><span>' + String(members.length).padStart(2, '0') + '</span></div>' +
         '<ul class="people' + (g.id === 'faculty' ? ' people--faculty' : '') + '">' + members.map(card).join('') + '</ul>' +

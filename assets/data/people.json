@@ -2,7 +2,7 @@
  "groups": [
   {
    "id": "faculty",
-   "title": "Faculty"
+   "title": "Faculty: PIs & Co-PIs"
   },
   {
    "id": "staff",
@@ -33,7 +33,20 @@
    "scholar": "https://scholar.google.com/citations?user=cRqh6lwAAAAJ&hl=en",
    "linkedin": "https://www.linkedin.com/in/shahram-rahimi-480284/",
    "website": "https://sites.google.com/view/shahramrahimi/home",
-   "campus": "ua"
+   "campus": "ua",
+   "lead": true
+  },
+  {
+   "name": "Dr. Andy Perkins",
+   "role": "Professor; Director at Mississippi State",
+   "interests": "Computational biology, graph theory, and high-performance computing",
+   "group": "faculty",
+   "campus": "msu",
+   "office": "Butler Hall 300",
+   "email": "perkins@cse.msstate.edu",
+   "photo": "assets/img/people/andy-perkins",
+   "website": "https://www.cse.msstate.edu/people/faculty/andy-perkins/",
+   "lead": true
   },
   {
    "name": "Dr. Sudip Mittal",
@@ -73,17 +86,6 @@
    "campus": "ua"
   },
   {
-   "name": "Dr. Andy Perkins",
-   "role": "Professor; Director at Mississippi State",
-   "interests": "Computational biology, graph theory, and high-performance computing",
-   "group": "faculty",
-   "campus": "msu",
-   "office": "Butler Hall 300",
-   "email": "perkins@cse.msstate.edu",
-   "photo": "assets/img/people/andy-perkins",
-   "website": "https://www.cse.msstate.edu/people/faculty/andy-perkins/"
-  },
-  {
    "name": "Logan Cummins",
    "role": "Research Associate",
    "interests": "Explainable AI, machine learning, cognitive science, and human-computer interaction",
@@ -113,7 +115,9 @@
    "email": "htripathi@crimson.ua.edu",
    "linkedin": "https://www.linkedin.com/in/himanshu-tripathi-154a80274",
    "scholar": "https://scholar.google.com/citations?user=1m6a2tAAAAAJ&hl=en",
-   "campus": "ua"
+   "campus": "ua",
+   "website": "https://himanshu5trpth.github.io/",
+   "photo": "assets/img/people/himanshu-tripathi"
   },
   {
    "name": "Shaswata Mitra",
@@ -162,7 +166,13 @@
   {
    "name": "Nazmul Hoque",
    "role": "PhD Student",
+   "interests": "Multi-agent systems, agent harnesses, software security, and vulnerability analysis",
    "group": "phd",
+   "email": "mhoque4@ua.edu",
+   "scholar": "https://scholar.google.com/citations?user=XEEFhWYAAAAJ&hl=en",
+   "linkedin": "https://www.linkedin.com/in/shafinnazmul/",
+   "github": "https://github.com/shafinnazmul",
+   "photo": "assets/img/people/nazmul-hoque",
    "campus": "ua"
   },
   {
@@ -182,6 +192,15 @@
    "email": "tp1333@msstate.edu",
    "photo": "assets/img/people/tom-pawelek",
    "website": "https://tompaw.net"
+  },
+  {
+   "name": "William Anderson",
+   "role": "PhD Student",
+   "interests": "Explainable intrusion detection, artificial immune systems, and cyber-physical systems",
+   "group": "phd",
+   "campus": "msu",
+   "email": "wha41@msstate.edu",
+   "scholar": "https://scholar.google.com/citations?user=FnBKvTQAAAAJ&hl=en"
   },
   {
    "name": "Charlotte Crowell",

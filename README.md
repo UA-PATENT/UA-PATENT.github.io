@@ -35,6 +35,7 @@ Edit [`assets/data/people.json`](assets/data/people.json). Each person is one en
 ```
 
 - `group` must be one of the `id`s in the `groups` list: `faculty`, `staff`, `phd`, `ms`, `ug`. Empty groups are hidden.
+- Faculty with `"lead": true` (currently Shahram Rahimi and Andy Perkins, the PIs) share the first row of the faculty section, in the order they appear in the file; the other faculty start on the next row, sorted by last name like the students. The section heading is the `faculty` group's `title`.
 - `campus` is `ua` or `msu` (default `ua`). Every card shows a **UA** or **MSU** badge with the university's full name above the person's name.
 - Students (`phd`, `ms`, `ug`) are listed by last name automatically, so new entries can go anywhere in the file. The last name is everything after the first name; add `"lastName": "…"` if that's wrong (for example, with a middle name). Faculty and staff keep the order in the file. The People page has campus filter chips, and `people.html?campus=ua` or `?campus=msu` opens it filtered (the Home campus cards link there).
 - `interests` is one plain-language line under the role, to help prospective students decide whom to contact. The current lines come from each person's Google Scholar profile (Andy Perkins: his MSU faculty page; Tom Pawelek: his website). Jasper Stone and Nazmul Hoque have none yet.
