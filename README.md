@@ -153,8 +153,11 @@ The magnifier in the header (or the `/` key, or Ctrl/⌘ + K) opens site search.
 
 - Styles live in `assets/css/style.css`. Colors are design tokens at the top, with dark and light themes.
 - Brand colors are UA Crimson `#9E1B32` and UA Gray `#828A8F`. Logo files are in `assets/img/logo/`:
-  - `patent-mark.svg`: the crest mark, a shield with a P and an analytics bar chart.
-  - `patent-lockup-light.svg` and `patent-lockup-dark.svg`: the full logo for light and dark backgrounds.
+  - `patent-logo-color.png`, `patent-logo-flat.png`, `patent-logo-grayscale.png`: the lab's logo artwork (eye mark, "PATENT Lab", full name, tagline) for documents and slides.
+  - `patent-mark.svg` (light backgrounds) and `patent-mark-dark.svg` (dark backgrounds): the eye mark alone, as a vector redrawn from the flat logo.
+  - `patent-lockup-light.svg` and `patent-lockup-dark.svg`: mark + "PATENT Lab" + full name. The dark one was used to make `og-image.jpg`, the link-preview image.
+  - No page loads these files: each page has its own inline copy of the mark (header) and lockup (footer). If you change the logo, update the inline SVG in all 11 pages as well. The files here are the logo kit for slides, posters, and documents.
+  - On the site, the inline logo uses the `--logo-*` colors in `style.css`, so it switches with the light and dark themes. `favicon.svg` uses the center of the mark on a white tile so it stays readable at 16 px.
 - **UA marks:** the nav shows UA's official Capstone A (Script A ®), and the footer shows the official UA wordmark. The unmodified files come from `assetfiles.ua.edu/brand/logos/` and live in `assets/img/ua/`. UA's rules require the Capstone A to appear with the University nameplate on the same page, so keep both. Don't recolor, redraw, or alter them; for other versions, contact Strategic Communications (brand.ua.edu).
 - **Sponsor logos:** official logos for NSF, NSA, DoD, ERDC (U.S. Army Corps of Engineers), Army, DOE, DOT, and ARC are in `assets/img/sponsors/`. They were rendered unmodified from public-domain seals on Wikimedia Commons, nsf.gov, and arc.gov. The Funding page states that they identify funding sources and imply no endorsement; keep that sentence. NSF requires award recipients to use its logo. To add a sponsor, drop `name.webp` in that folder and add it to `SPONSOR_LOGOS` in the page generator.
 - **Cache-busting:** every CSS and JS link carries `?v=<content hash>`, so visitors always get the current files after a change. Regenerate the pages after editing CSS or JS so the hash updates.
