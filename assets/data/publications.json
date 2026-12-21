@@ -16,6 +16,24 @@
    "topics": []
   },
   {
+   "title": "Agent Independence Index: Quantifying Utility–Disclosure Tradeoffs in Role-Restricted LLMs",
+   "year": 2026,
+   "type": "journal",
+   "authors": "H. Tripathi, K. Rahimi, N. Amiri Golilarz",
+   "venue": "Manuscript",
+   "status": "Manuscript",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:4OULZ7Gr8RgC",
+   "cites": 0,
+   "topics": [
+    "agentic",
+    "llm"
+   ],
+   "faculty": [
+    "golilarz"
+   ],
+   "curated": true
+  },
+  {
    "title": "AI Identification: An Integrated Framework for Sustainable Governance in Digital Enterprises",
    "year": 2026,
    "type": "journal",
@@ -27,6 +45,23 @@
     "rahimi"
    ],
    "topics": []
+  },
+  {
+   "title": "One Mind, Many Roles? Quantifying Information Leakage in Role-Restricted LLMs",
+   "year": 2026,
+   "type": "journal",
+   "authors": "H. Tripathi, K. Rahimi, N. Amiri Golilarz",
+   "venue": "Manuscript",
+   "status": "Manuscript",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:fPk4N6BV_jEC",
+   "cites": 1,
+   "topics": [
+    "llm"
+   ],
+   "faculty": [
+    "golilarz"
+   ],
+   "curated": true
   },
   {
    "title": "One Patch Is All You Need: Joint Surface Material Reconstruction and Classification from Minimal Visual Cues",
@@ -106,7 +141,6 @@
     "mittal"
    ],
    "topics": [
-    "healthcare",
     "vision"
    ]
   },
@@ -520,6 +554,26 @@
     "rahimi"
    ],
    "topics": []
+  },
+  {
+   "title": "Estimating Reliability of Electric Vehicle Charging Ecosystem Using the Principle of Maximum Entropy",
+   "year": 2025,
+   "type": "journal",
+   "authors": "H. Tripathi, S. Neupane, S. Rahimi, N. Amiri Golilarz, S. Mittal, M. Sepehrifar",
+   "venue": "arXiv:2508.00916; MS thesis, Mississippi State University",
+   "status": "Preprint",
+   "url": "https://arxiv.org/abs/2508.00916",
+   "cites": 4,
+   "topics": [
+    "cps"
+   ],
+   "faculty": [
+    "golilarz",
+    "mittal",
+    "neupane",
+    "rahimi"
+   ],
+   "curated": true
   },
   {
    "title": "MedBayes-Lite: A Clinical Uncertainty Governance Layer for Risk-Aware Medical Decision Support",
@@ -1312,9 +1366,7 @@
    "faculty": [
     "rahimi"
    ],
-   "topics": [
-    "healthcare"
-   ]
+   "topics": []
   },
   {
    "title": "Factors associated with long-term mechanical ventilation in patients undergoing cardiovascular surgery",
@@ -1419,6 +1471,18 @@
    "topics": [
     "security"
    ]
+  },
+  {
+   "title": "Experimental Approach Toward Training and Analysing Siamese Deep Neural Network for Sentence with No Repeated Expressions",
+   "year": 2023,
+   "type": "conference",
+   "authors": "H. Tripathi",
+   "venue": "2023 14th International Conference on Computing Communication and Networking Technologies (ICCCNT)",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:UeHWp8X0CEIC",
+   "cites": 9,
+   "topics": [],
+   "faculty": [],
+   "curated": true
   },
   {
    "title": "Generative Data Augmentation for Arabic Handwritten Digit Recognition Boosting Real-time OCR Capabilities",
@@ -1563,6 +1627,20 @@
    ]
   },
   {
+   "title": "Cleansing and Refinement of Sub-Aquatic and Soft Light Images Using Retinex Color Recovery",
+   "year": 2022,
+   "type": "journal",
+   "authors": "H. Tripathi, ...",
+   "venue": "International Journal of Innovative Research in Technology 8 (12)",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:2osOgNQ5qMEC",
+   "cites": 0,
+   "topics": [
+    "vision"
+   ],
+   "faculty": [],
+   "curated": true
+  },
+  {
    "title": "Explainable Intrusion Detection Systems (X-IDS): A Survey of Current Methods, Challenges, and Opportunities",
    "year": 2022,
    "type": "journal",
@@ -1701,6 +1779,18 @@
    ]
   },
   {
+   "title": "AI-Based Real-Time Surveillance",
+   "year": 2022,
+   "type": "conference",
+   "authors": "H. Mittal, H. Tripathi, S. S. Tripathi",
+   "venue": "Emerging Technologies in Data Mining and Information Security (Proceedings)",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:9yKSN-GCB0IC",
+   "cites": 0,
+   "topics": [],
+   "faculty": [],
+   "curated": true
+  },
+  {
    "title": "Creating an explainable intrusion detection system using self organizing maps",
    "year": 2022,
    "type": "conference",
@@ -1762,6 +1852,30 @@
     "security",
     "cps"
    ]
+  },
+  {
+   "title": "Selfie Mask Smart ATM Vending Machine",
+   "year": 2022,
+   "type": "conference",
+   "authors": "H. Mittal, H. Dubey, S. S. Tripathi, H. Tripathi",
+   "venue": "Proceedings of the Advancement in Electronics & Communication Engineering",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:u-x6o8ySG0sC",
+   "cites": 0,
+   "topics": [],
+   "faculty": [],
+   "curated": true
+  },
+  {
+   "title": "Smart Real Time Dataveillance with Artificial Intelligence",
+   "year": 2022,
+   "type": "conference",
+   "authors": "H. Mittal, S. Tripathi, H. Tripathi",
+   "venue": "Proceedings of the International Conference on Innovative Computing",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:u5HHmVD_uO8C",
+   "cites": 1,
+   "topics": [],
+   "faculty": [],
+   "curated": true
   },
   {
    "title": "CTI4AI: Threat Intelligence Generation and Sharing after Red Teaming AI Models",
@@ -1948,6 +2062,18 @@
     "golilarz"
    ],
    "topics": []
+  },
+  {
+   "title": "Safeguarding Anonymity of Web Users Identity Using Login Key",
+   "year": 2021,
+   "type": "journal",
+   "authors": "S. S. Tripathi, H. Tripathi, H. Mittal",
+   "venue": "Recent Trends in Parallel and Distributed Processing Techniques (RTPDP-2021)",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:qjMakFHDy7sC",
+   "cites": 0,
+   "topics": [],
+   "faculty": [],
+   "curated": true
   },
   {
    "title": "Secure V2V and V2I Technologies for the Next-Generation Intelligent Transportation Systems",
@@ -2177,7 +2303,6 @@
     "rahimi"
    ],
    "topics": [
-    "healthcare",
     "cps"
    ]
   },
@@ -2240,6 +2365,18 @@
    "topics": [
     "cps"
    ]
+  },
+  {
+   "title": "Simulation of Pilot Behavior in Air to Ground Combat Using Deep Reinforcement Learning",
+   "year": 2021,
+   "type": "conference",
+   "authors": "Y. P. Singh, P. Singh, H. Tripathi, M. Diwakar",
+   "venue": "2021 IEEE 8th Uttar Pradesh Section International Conference on Electrical, Electronics and Computer Engineering (UPCON)",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=1m6a2tAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=1m6a2tAAAAAJ:d1gkVwhDpl0C",
+   "cites": 3,
+   "topics": [],
+   "faculty": [],
+   "curated": true
   },
   {
    "title": "The case for latent variable vs deep learning methods in misinformation detection: An application to covid-19",

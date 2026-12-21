@@ -87,7 +87,7 @@ Edit [`assets/data/publications.json`](assets/data/publications.json). The list 
 - `authors`, `venue`, `award`, and `status` are optional. Current lab members' names appear in bold automatically.
 - The home page publication count and lab member count are read from these files, so they stay current.
 
-**What's included:** journal and conference papers from 2021 onward on the Google Scholar profiles of Drs. Rahimi, Mittal, Amiri Golilarz, and Neupane, with duplicate versions merged. Preprints, theses, books, patents, and grant records are left out.
+**What's included:** journal and conference papers from 2021 onward on the Google Scholar profiles of Drs. Rahimi, Mittal, Amiri Golilarz, and Neupane, with duplicate versions merged. Preprints, theses, books, patents, and grant records are left out. Exception: a PATENT student's own papers are listed in full when the lab decides to, as `curated` entries (Himanshu Tripathi's 2021–2026 papers, including his preprint and two manuscripts, were added this way in December 2026). The sync keeps curated entries as written.
 
 **Partner lab:** the BRAINS Lab (sites.ua.edu/brains) is a partner, not part of PATENT. Its papers count as PATENT publications only when Dr. Rahimi or Dr. Mittal is a co-author; the sync script applies this rule (`partner_lab_*` in `scripts/scholar_config.json`). The site links to BRAINS from the footer and the About page only.
 

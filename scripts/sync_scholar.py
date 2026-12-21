@@ -170,7 +170,7 @@ CASE = [(r"\bai\b", "AI"), (r"\bllms\b", "LLMs"), (r"\bllm\b", "LLM"), (r"\bchat
         (r"\bmississippi state university\b", "Mississippi State University"), (r"\bieee\b", "IEEE"), (r"IEEE access\b", "IEEE Access")]
 TOPICS = {
     "security": r"intrusion|malware|cyber|secur|threat|ddos|proof of work|privacy|zero trust|attack|adversarial|poison|firewall|rules of engagement|defense|whitelist|bugs framework|cwe|vulnerab|ransomware|phishing",
-    "healthcare": r"patient|medical|clinical|sepsis|covid|\bhealth(?:care)?\b|hospital|mri|lesion|sclerosis|cancer|tumor|retinal|ecg|arrhythmia|mental|ventilation|hipaa|drug|protein|compartmental|disinfection|disease|brain",
+    "healthcare": r"patient|medical|clinical|sepsis|covid|\bhealth(?:care)?\b|hospital|mri|lesion|sclerosis|cancer|tumor|retinal|ecg|arrhythmia|\bmental|ventilation|hipaa|drug|protein|compartmental|disinfection|disease|brain",
     "cps": r"robot|humanoid|vehicle|navigation|path planning|digital twin|cyber-physical|maintenance|remaining useful|machinery|fault|charging|internet of things|iot|smart cit|coverage|manufacturab|farming|agricultur|drone|uav|unmanned",
     "vision": r"image|vision|visual|lidar|point cloud|obstacle|crack detection|mri|flair|rgb|gaze|surface|handwritten|ocr|hyperspectral|segmentation|u-net|video|denois|pixel",
     "agentic": r"\bagent|agentic|multi-agent|multiagent",
